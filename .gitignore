@@ -1,0 +1,40 @@
+# 本机文件与开发缓存
+.DS_Store
+**/.DS_Store
+node_modules/
+npm-debug.log*
+playwright-report/
+test-results/
+coverage/
+.vscode/
+.idea/
+
+# 本地配置、身份凭据和私有证书
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+*.crt
+*.cer
+*.jks
+*.keystore
+*.ppk
+.ssh/
+.aws/
+.npmrc
+.netrc
+credentials*.json
+secrets*.json
+
+# 独立托管目录、部署包与本地交付资料
+/sites/
+/dist/
+*.zip
+/光序-*.png
+/光序-*.md
+/demo/界面预览.png
+
+# 根目录下的内部规划与讨论稿
+/*方案*.md
