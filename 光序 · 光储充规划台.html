@@ -1,0 +1,1015 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>光序 · 鄂尔多斯光储充规划台</title><style>*{box-sizing:border-box} :root{--ink:#173832;--mut:#667d78;--line:#dfe8e4;--teal:#00785f;--forest:#103d35;--mint:#e6f5ef;--amber:#b57519;--bg:#f2f5f3;--shadow:0 3px 8px #16352d05,0 1px 2px #16352d06}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .16s,color .16s,box-shadow .16s;border:none;background:none;white-space:nowrap;padding:0}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #47be9a99;outline-offset:2px}button:hover{color:var(--teal)}button:active{transform:translateY(1px)}svg.ic{flex:none;vertical-align:middle}h1,h2,h3,p{margin:0}h1{font-size:25px;letter-spacing:-.6px}h2{font-size:18px;letter-spacing:-.3px}h3{font-size:15px}p{line-height:1.7}a{color:var(--teal)}.row,.between,.inline,.tools,.nav,.brand,.step,.headnav,.pill,.legend,.leg,.kv,.unitbox,.strip,.metric .label{display:flex;align-items:center}.row,.inline,.tools{gap:10px}.between,.kv{justify-content:space-between;gap:12px}.wrap{flex-wrap:wrap}.dim,small{color:var(--mut)}small,.small{font-size:12px}.num,strong,.val,b,td{font-variant-numeric:tabular-nums}b,strong{font-weight:650}.nowrap{white-space:nowrap}.grow{flex:1}.green,.link{color:var(--teal)}.amber{color:var(--amber)}.warn{color:#b95434}.link{font-weight:550;font-size:13px}.link:hover{text-decoration:underline}header{background:#103f37;color:#fff}.headnav,main{max-width:1650px;margin:auto;padding:0 clamp(20px,3vw,54px)}.headnav{height:70px;justify-content:space-between;gap:18px}.brand{gap:10px;white-space:nowrap}.brand b{font-size:22px;letter-spacing:1px}.brand span{font-size:14px;letter-spacing:.5px;font-weight:500;color:#d2e6e1;padding-left:12px;border-left:1px solid #ffffff42;line-height:1.15}.nav{gap:clamp(3px,.7vw,14px);height:100%}.step{font-weight:500;font-size:14px;height:40px;gap:7px;color:#c8ded7;padding:0 clamp(8px,1vw,17px);border-radius:9px}.step:hover,.headbtn:hover{background:#ffffff16;color:white}.step.on{background:#2f6258;color:white;box-shadow:inset 0 0 0 1px #8fd4bd30}.step.on svg{color:#a5edd0}.headbtn{color:#dbebe6;padding:7px;font-size:13px;border-radius:8px}.btn,.primary,.ghost,.export{height:38px;padding:0 14px;border-radius:8px;font-weight:550;font-size:13px}.btn{background:white;border:1px solid #d8e2de;box-shadow:0 1px 2px #22473305}.btn:hover{border-color:#80b7a6;background:#f9fffc}.export{background:#e1f4e8;color:#104638}.export:hover{background:white}.primary{background:var(--teal);color:#fff}.primary:hover{background:#00634e;color:white;box-shadow:0 3px 12px #116a5733}.ghost{background:var(--mint);color:var(--teal)}.ghost:hover{background:#d3eee2}.square{height:34px;width:34px;border-radius:7px;flex-shrink:0}.square:hover{background:#eef4f0}.titlebar{margin:23px 0 20px}.titlebar h1{line-height:1.4}.titlebar .row{gap:12px}.sub{font-size:13px;color:var(--mut);margin-top:5px}.pill{display:inline-flex;gap:5px;border-radius:6px;padding:3px 8px;background:#fff3da;color:#995c0b;font-size:12px;font-weight:550;white-space:nowrap}.pill.good{background:#e3f4ed;color:#08745c}.pill.info{background:#ebf2f8;color:#4b6b8a}.card,.mapbox{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);min-width:0}.main-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(335px,28.5vw,440px);gap:18px}.main-grid>section{min-width:0}.mapbox{position:relative;overflow:hidden;background:#c5d7ca;isolation:isolate;min-height:465px;touch-action:pan-y}.scene{position:absolute;inset:0;transition:transform .28s;user-select:none}.scene.drag{transition:none}.city{width:100%;height:100%;display:block}.scene.zoomed{cursor:grab;touch-action:none}.mapbox:after{content:"";position:absolute;inset:0;box-shadow:inset 0 1px 30px #3a685e13;pointer-events:none}.maptop,.mapfoot{position:absolute;display:flex;align-items:center;gap:8px;left:19px}.maptop{top:18px}.mapfoot{bottom:17px}.float,.zoom,.maplist{background:#fffffff7;border-radius:9px;box-shadow:0 3px 10px #253d3824;border:1px solid #ffffffcc}.maptop .float,.mapfoot .float{display:flex;align-items:center;padding:9px 13px;gap:7px;font-weight:600;font-size:13px}.mapfoot .float{padding:7px 11px;font-size:12px;font-weight:500;color:#49665d}.maplist{position:absolute;left:19px;top:66px;z-index:5;min-width:220px;padding:6px}.maplist button,.listbtn{display:flex;justify-content:flex-start;text-align:left;gap:10px;width:100%;padding:12px;border-radius:8px}.maplist button:hover,.listbtn:hover{background:#edf6f1}.maplist button.active{color:var(--teal);background:#e9f6f0}.zoom{position:absolute;right:18px;bottom:18px;padding:3px}.zoom button{display:flex;width:32px;height:32px}.zoom button+button{border-top:1px solid var(--line)}.north{position:absolute;right:20px;top:19px;display:grid;place-items:center;border-radius:50%;width:39px;height:39px;background:#ffffffed;box-shadow:0 2px 9px #324b4322}.sitebubble{position:absolute;transform:translate(-50%,-100%);left:50.5%;top:35%;background:#123e35;color:white;font-weight:600;padding:9px 15px;border-radius:9px;box-shadow:0 4px 12px #16392d33;max-width:82%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.panel,.viz,.lower{padding:22px 24px}.panel{display:flex;flex-direction:column;gap:17px;min-height:498px}.panel .next{margin-top:auto;width:100%;height:43px;font-size:14px}.panel .klabel{margin-bottom:8px;font-size:13px;color:#304f47;font-weight:550}.selector{border-radius:9px;border:1px solid #d8e4df;width:100%;padding:10px 11px;text-align:left;justify-content:flex-start;gap:9px;background:#fafcfb;white-space:normal;font-size:14px;font-weight:550}.selector:hover{border-color:#6caa99}.selector span:nth-child(2){flex:1}.selector .ic:first-child{color:var(--teal)}.seg{display:flex;gap:3px;background:#f0f4f2;border-radius:9px;padding:4px;align-items:center;max-width:100%}.seg button{flex:1;min-width:0;font-size:13px;padding:6px 9px;font-weight:500;border-radius:6px;color:#577068}.seg button:hover{color:#115b47}.seg button.on{box-shadow:0 1px 4px #23352f1a,inset 0 0 0 1px #dce7e2;background:white;color:var(--teal);font-weight:650}.seg.em{background:#eef4f1}.seg.em .on{background:#d4eee3;box-shadow:none;color:#006851}.sliderlist{display:grid;gap:15px}.sl .kv{font-size:13px;font-weight:500;min-height:25px}.sl .val{font-size:16px;color:#006d57}.sl .val small{font-weight:450;color:#607b71;margin-left:3px}.sl input[type=range]{display:block;width:100%;height:5px;appearance:none;border-radius:9px;background:linear-gradient(to right,#158971 0 var(--v),#e2ebe7 var(--v) 100%);cursor:pointer;margin:11px 0 6px}.sl input[type=range]::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border-radius:50%;background:white;border:2px solid #0f886c;box-shadow:0 2px 5px #1b624833}.sl input[type=range]::-moz-range-thumb{background:white;border:2px solid var(--teal);border-radius:50%}.sl .ends{display:flex;justify-content:space-between;font-size:11px;color:#789288;margin-top:8px}.divider{border-top:1px solid var(--line)}.panel .divider{margin:0}.panel .tip{margin-bottom:-2px}.tip{background:#f2f7f4;color:#527267;border-radius:9px;font-size:12px;padding:11px 13px;line-height:1.7;display:flex;align-items:flex-start;gap:8px}.tip svg{margin-top:2px}.tip.warn{background:#fff5e7;color:#97601d}.strip{margin-top:18px;padding:21px 0;align-items:stretch}.metric{flex:1;min-width:0;padding:0 clamp(16px,2vw,34px);display:flex;flex-direction:column;gap:5px}.metric+.metric{border-left:1px solid var(--line)}.metric .label{font-size:13px;color:#526e65;gap:8px;font-weight:500}.metric .label .ic{color:#00896d}.metric .num{font-size:clamp(24px,2.1vw,34px);font-weight:650;letter-spacing:-.7px;line-height:1.35}.metric .num small{margin-left:5px;font-weight:500;font-size:13px;letter-spacing:0}.metric small{line-height:1.45}.lower{margin-top:18px}.lower h2,.viz h2{font-size:17px}.block{margin-top:18px}.legend{flex-wrap:wrap;gap:10px 16px;color:#5c756d;font-size:12px}.leg{gap:5px}.dot{display:inline-block;width:9px;height:9px;border-radius:3px}.diagram{width:100%;height:100%;display:block}.plan{display:flex;flex-direction:column;overflow:hidden}.plan .diagram{height:100%;position:absolute}.planmap{flex:1;position:relative;min-height:345px}.plan .between,.plan .legend{padding:17px 22px}.viz{display:flex;flex-direction:column;gap:16px}.viz .chart{flex:1;display:grid;align-content:center}.chart svg{overflow:visible;width:100%;display:block}.chart text{font-family:inherit;fill:#688078;font-size:12px}.highlight{border:1px solid #ddece5;border-radius:11px;padding:12px;background:#f5faf7}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.facts>div{padding:14px;border-radius:10px;background:#f4f8f6}.facts strong{display:block;font-size:20px;margin-top:5px}.facts strong small{font-weight:450}.tablewrap{overflow:auto;max-height:480px;border:1px solid #e4ece8;border-radius:10px}table{border-collapse:separate;border-spacing:0;text-align:right;width:100%;font-size:13px;white-space:nowrap}th{font-weight:500;color:#63796f;background:#f3f7f5;position:sticky;top:0;z-index:1}td,th{padding:12px 14px}td{border-top:1px solid #ebf0ed}th:first-child,td:first-child{text-align:left}tr.sel td{background:#eaf7f1;color:#08654e;font-weight:550}tr.selectable{cursor:pointer}tr.selectable:hover td{background:#e3f5ee}footer{text-align:center;padding:25px 10px;font-size:12px;color:#749085}.compareCards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 12px}.compareCards button{cursor:pointer;white-space:normal;display:block;text-align:left;padding:16px;border:1px solid var(--line);border-radius:11px}.compareCards button:hover,.compareCards button.sel{background:#eff9f4;border-color:#54aa90}.compareCards h3{margin:6px 0 10px}.compareCards .kv{margin-top:8px;font-size:13px}.listbtn{border:1px solid var(--line);margin-top:12px;white-space:normal;padding:16px}.listbtn em{font-style:normal;font-size:12px;color:#779086;display:block}.listbtn.sel{background:#eef8f3;border-color:#4ca68d}
+
+.shade{position:fixed;inset:0;background:#102f2a63;z-index:30;display:flex;justify-content:flex-end}.drawer{background:white;box-shadow:-6px 0 25px #12291f15;display:flex;flex-direction:column;width:min(650px,100vw);height:100%;animation:slide .13s ease}.drawer.wide{width:min(840px,100vw)}@keyframes slide{from{transform:translateX(18px)}}.drawer>div{padding:20px 26px}.drawer .body{overflow:auto;flex:1;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.drawer .body>h3,.groupTitle{margin:24px 0 10px}.body p,.prose li{font-size:13px;color:#567068;line-height:1.8}.prose ul{padding-left:20px}.prose h3{margin:18px 0 7px}.prose a{display:inline-flex;align-items:center;gap:4px;font-weight:600;font-size:14px;margin-top:18px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}.fields label,.field{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:550}.unitbox{padding:8px 10px;border:1px solid #dce5e0;border-radius:8px;background:#fbfcfc}.unitbox input,.tiny input{border:none;outline:none;width:100%;min-width:20px;background:transparent;font-weight:550;font-size:15px}.unitbox:focus-within{border-color:#00795c;box-shadow:0 0 0 2px #00795c20}.unitbox small{white-space:nowrap;font-weight:400}.fields div{min-width:0}.drawer textarea{display:block;width:100%;border:1px solid var(--line);border-radius:10px;resize:vertical;margin-top:10px;font:inherit;padding:12px}input:invalid{color:#ba4325}.tiny{display:inline-flex;align-items:center;border:1px solid var(--line);background:#fafcfb;border-radius:7px;max-width:100px;padding:6px}.tiny input{font-size:13px;text-align:right}.dense td,.dense th{padding:7px 9px}.dense select{border-radius:6px;border:1px solid var(--line);padding:6px;background:#fff}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{font-size:13px;padding:7px 12px;border-radius:8px;background:#eff5f1}.tabs button.sel{background:var(--teal);color:white}.hidden{display:none!important}#toast{position:fixed;bottom:34px;left:50%;transform:translate(-50%,20px);padding:12px 20px;color:white;background:#123c33;box-shadow:0 4px 14px #0002;opacity:0;border-radius:10px;pointer-events:none;z-index:60;max-width:92vw;transition:.18s}#toast.show{opacity:1;transform:translate(-50%,0)}.strongcell{font-weight:600}.subhead{margin:18px 0 8px}.scene svg{pointer-events:none}.sitebadge{display:flex;gap:7px;align-items:center}.factrow{font-size:13px}.actions{display:flex;gap:12px;flex-wrap:wrap}.statusline{margin-top:12px}.hr{cursor:pointer}.hr:hover{fill:#368f7720}.viz .seg{max-width:100%}.panel .short{font-size:12px}.pills{display:flex;gap:6px;flex-wrap:wrap}.pills button{border:1px solid #dbe5e1;border-radius:7px;padding:6px 10px;color:#516e65;font-size:13px}.pills button.on{background:#e5f5ed;border-color:#51ab91;color:#00694f;font-weight:600}.summaryline{padding:12px 0 0;font-size:13px;color:#59736a}.controls{display:flex;flex-direction:column;gap:14px}.mapinfo{font-weight:500}.upper{text-transform:uppercase;letter-spacing:.7px}.scrolltabs{overflow-x:auto;scrollbar-width:none}.break{overflow-wrap:anywhere}.padded{padding-top:12px}
+@media(min-width:1500px){.panel{min-height:565px;gap:20px;padding:25px 28px}.sliderlist{gap:22px}.titlebar{margin:28px 0 22px}}
+@media(max-width:1190px){.brand span{display:none}.panel,.viz,.lower{padding:18px}.headnav,main{padding:0 20px}.main-grid{gap:14px}.headnav{gap:10px}.step{padding:0 10px}.titlebar .tools{gap:6px}.headnav .tools{gap:4px}}
+@media(max-width:1000px){.step{font-size:13px;gap:5px;padding:0 9px}.headbtn span,.titlebar .tools .btn span{display:none}.headnav .export{padding:0 10px}.headnav,main{padding:0 14px}.main-grid{grid-template-columns:minmax(0,1fr) 304px}.panel{gap:14px}.metric{padding:0 13px}.maptop,.mapfoot{left:12px}.facts>div{padding:8px}.facts strong{font-size:17px}.viz .between{flex-wrap:wrap}.nav{gap:3px}.brand{gap:6px}.brand b{font-size:19px}.mapbox{min-height:430px}.compareCards{gap:8px}.compareCards button{padding:10px}}
+@media(max-width:860px){.headnav{height:auto;display:grid;grid-template-columns:1fr auto;padding-top:10px;gap:8px}.nav{grid-row:2;grid-column:1/3;justify-content:space-between;padding:3px 0 10px}.brand span,.headbtn span{display:block}.step{flex:1;height:36px}.main-grid{grid-template-columns:100%}.panel{min-height:0}.mapbox{min-height:0;height:clamp(310px,57vw,480px)}.titlebar{margin:15px 0}.panel .next{margin-top:0}.panel .klabel{margin-bottom:5px}.panel{gap:16px}.sliderlist{gap:15px}.planmap{min-height:360px}.metric{flex:auto;width:50%}.strip{flex-wrap:wrap;row-gap:20px}.metric:nth-child(3){border:none}.seg button{padding:6px}.metric .num{font-size:25px}.panel .sl input[type=range]{height:6px}h1{font-size:22px}}
+@media(max-width:600px){.step{flex-direction:column;gap:3px;font-size:11px;height:49px;padding:2px 5px}.titlebar{align-items:flex-start;gap:8px}.titlebar .tools{gap:4px}.titlebar h1{font-size:19px}.titlebar .row{gap:6px;flex-wrap:wrap}.titlebar .sub{font-size:11px}.titlebar .btn{padding:0 8px;height:32px}.titlebar .pill{font-size:10px;padding:2px 5px}.brand span{font-size:12px}.headbtn span{display:none}.headnav .export{height:33px}.headnav,main{padding-left:11px;padding-right:11px}.mapbox{height:288px}.maptop,.mapfoot{left:10px}.maptop{top:10px}.mapfoot{bottom:10px}.maptop .float,.mapfoot .float{font-size:11px;padding:6px 9px}.north{top:10px;right:10px;width:32px;height:32px}.zoom{right:10px;bottom:10px}.zoom button{height:28px;width:28px}.sitebubble{font-size:12px;padding:6px 10px}.maplist{left:10px;top:50px}.panel,.viz,.lower{padding:16px}.mapbox,.card{border-radius:12px}.planmap{min-height:240px}.plan .legend{padding:12px}.main-grid{gap:12px}.strip,.lower{margin-top:12px}.metric .label{font-size:12px}.metric .num{font-size:22px}.metric small{font-size:11px}.compareCards{grid-template-columns:1fr}.drawer>div{padding:16px}.fields{gap:12px 10px}.body .tablewrap{max-height:55vh}.dense input{min-width:49px}.dense td,.dense th{padding:6px}.unitbox{padding:7px}.lower>.between,.plan .between{flex-wrap:wrap}.facts{gap:6px}.facts strong{font-size:15px}.facts small{font-size:11px}.panel,.viz{gap:13px}.strip{padding:16px 0}.chart text{font-size:17px}.pills button{padding:6px 8px}.tip{font-size:12px}.titlebar .tools .btn{width:32px}.body input{font-size:16px}}
+
+@media(max-width:600px){.titlebar{flex-wrap:wrap;align-items:center;gap:9px}.titlebar .tools .btn{font-size:11px;padding:0 6px;flex:1;width:auto;height:31px;gap:4px}.titlebar .tools .btn span{display:inline}.titlebar .tools{width:100%;justify-content:space-between}.titlebar .tools .btn svg{width:14px}.titlebar .sub{display:none}.titlebar .row{flex-wrap:wrap}.titlebar{margin:12px 0}.selector{width:100%}.panel .next{min-height:43px}.drawer>div{padding:14px}.drawer .actions{flex-wrap:wrap}}
+
+/* Review build: keep controls accessible on narrow touch screens. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.drawer{height:100vh;height:100dvh}
+.drawer>div:last-child{padding-bottom:max(16px,env(safe-area-inset-bottom));flex-wrap:wrap;gap:8px}
+.drawer .body{overscroll-behavior:contain}
+.tablewrap{overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+header button,.titlebar button,.zoom button,.seg button,.drawer button{touch-action:manipulation}
+@media(max-width:860px){
+ .headnav{grid-template-columns:minmax(0,1fr) auto}
+ .headnav .nav,.headnav .step,.brand,.controls,.seg,.panel .selector{min-width:0}
+ .headnav .step{padding-inline:4px}
+ .sl input[type=range]{margin:16px 0 12px;touch-action:pan-y}
+ .sl input[type=range]::-webkit-slider-thumb{height:22px;width:22px;box-shadow:0 0 0 5px #13856910}
+ .sl input[type=range]::-moz-range-thumb{width:20px;height:20px}
+ .sl .val{min-height:32px}
+ .seg button,.pills button,.drawer .tabs button,.maptop .float,.drawer .square,.zoom button{min-height:36px}
+ .zoom button{width:36px}
+ .drawer button.btn,.drawer button.primary{min-height:40px}
+ .panel .next{min-height:46px}
+ .body .tablewrap{max-height:52dvh}
+ .drawer input:not([type=checkbox]),.drawer textarea,.drawer select{font-size:16px}
+ .drawer .unitbox{padding:10px}
+ .tablewrap td:first-child,.tablewrap th:first-child{position:sticky;left:0;box-shadow:1px 0 0 #dfe8e4}
+ .tablewrap td:first-child{background:white}
+ .tablewrap th:first-child{z-index:2}
+ .tablewrap .sel td:first-child{background:#eaf7f1}
+ .tablewrap td,.tablewrap th{padding-inline:10px}
+ .body .dense td,.body .dense th{padding:7px 5px}
+ .body .dense .tiny{padding:5px 3px}
+ .chart svg{min-width:0}
+ .unitbox,.unitbox input{min-width:0}
+ .unitbox input{flex:1;width:0}
+ .fields label,.fields small{overflow-wrap:anywhere}
+}
+@media(max-width:600px){
+ .titlebar .tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .titlebar .tools .btn{padding:0 3px;height:38px;gap:3px;font-size:12px}
+ .titlebar .tools .btn svg{width:14px}
+ .headnav .nav .step{font-size:12px}
+ .headnav .headbtn span{display:none}
+ .panel .tip,.drawer p{font-size:13px}
+ .panel .selector{min-height:46px}
+ .panel .sl .kv,.panel .klabel,.panel .seg button{font-size:14px}
+ .viz .highlight{align-items:start;flex-direction:column;gap:4px}
+ .viz .highlight .small{gap:5px 14px;font-size:13px}
+ .viz .highlight b{white-space:nowrap}
+ .chart text{font-size:21px}
+ .chart{padding-inline:12px 2px}
+ .drawer .body .tablewrap{max-height:49dvh}
+ .drawer .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .drawer .tabs button{padding:6px 2px}
+ .drawer .seg{flex-wrap:wrap}
+ .drawer .seg button{flex-basis:40%}
+ .drawer .body .dense .tiny{max-width:61px}
+ .drawer .body .dense input{min-width:40px;width:100%}
+ .drawer .body .dense td{font-size:12px}
+ .drawer .body .dense input[type=number]{appearance:textfield;-moz-appearance:textfield}
+ .dense input::-webkit-outer-spin-button,.dense input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+ .drawer .field .unitbox input{width:100%}
+ .drawer .unitbox small{font-size:11px}
+ .facts strong{overflow-wrap:anywhere}
+}
+@media(max-width:374px){
+ .brand span,.titlebar .tools .btn svg{display:none}
+ .titlebar .tools .btn{font-size:12px}
+ .headnav .step{padding:2px;font-size:11px}
+ .drawer>div{padding-inline:10px}
+ .drawer .body .dense td,.drawer .body .dense th{padding-inline:4px}
+ .drawer .body .dense .tiny{max-width:54px}
+ .panel .seg button{font-size:13px}
+ .mapfoot .float{font-size:11px}
+ .metric{padding-inline:10px}
+ .metric small{font-size:11px}
+ .drawer>div:last-child button{padding-inline:9px;font-size:12px}
+}
+@media (max-height:490px) and (orientation:landscape){
+ .drawer>div{padding:8px 14px}
+ .drawer>div:last-child{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+ .drawer .body .tablewrap{max-height:none}
+}
+</style></head><body><div id="app"></div><div id="overlay"></div><div id="toast" role="status"></div><script>/*ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+const icons={"MapPin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","Building2":"<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>","SquareParking":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M9 17V7h4a3 3 0 0 1 0 6H9\"/>","Sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","BatteryCharging":"<path d=\"m11 7-3 5h4l-3 5\"/><path d=\"M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935\"/><path d=\"M22 14v-4\"/><path d=\"M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936\"/>","ChartNoAxesCombined":"<path d=\"M12 16v5\"/><path d=\"M16 14v7\"/><path d=\"M20 10v11\"/><path d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\"/><path d=\"M4 18v3\"/><path d=\"M8 14v7\"/>","Wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"/><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"/>","PanelsTopLeft":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M9 21V9\"/>","SunMedium":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 3v1\"/><path d=\"M12 20v1\"/><path d=\"M3 12h1\"/><path d=\"M20 12h1\"/><path d=\"m18.364 5.636-.707.707\"/><path d=\"m6.343 17.657-.707.707\"/><path d=\"m5.636 5.636.707.707\"/><path d=\"m17.657 17.657.707.707\"/>","Map":"<path d=\"M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z\"/><path d=\"M15 5.764v15\"/><path d=\"M9 3.236v15\"/>","Layers":"<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/>","ZoomIn":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><line x1=\"21\" x2=\"16.65\" y1=\"21\" y2=\"16.65\"/><line x1=\"11\" x2=\"11\" y1=\"8\" y2=\"14\"/><line x1=\"8\" x2=\"14\" y1=\"11\" y2=\"11\"/>","ZoomOut":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><line x1=\"21\" x2=\"16.65\" y1=\"21\" y2=\"16.65\"/><line x1=\"8\" x2=\"14\" y1=\"11\" y2=\"11\"/>","Navigation":"<polygon points=\"3 11 22 2 13 21 11 13 3 11\"/>","LocateFixed":"<line x1=\"2\" x2=\"5\" y1=\"12\" y2=\"12\"/><line x1=\"19\" x2=\"22\" y1=\"12\" y2=\"12\"/><line x1=\"12\" x2=\"12\" y1=\"2\" y2=\"5\"/><line x1=\"12\" x2=\"12\" y1=\"19\" y2=\"22\"/><circle cx=\"12\" cy=\"12\" r=\"7\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","Plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","Minus":"<path d=\"M5 12h14\"/>","ChevronDown":"<path d=\"m6 9 6 6 6-6\"/>","ChevronUp":"<path d=\"m18 15-6-6-6 6\"/>","ChevronRight":"<path d=\"m9 18 6-6-6-6\"/>","ChevronLeft":"<path d=\"m15 18-6-6 6-6\"/>","ArrowUpRight":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","ArrowRight":"<path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/>","Settings2":"<path d=\"M14 17H5\"/><path d=\"M19 7h-9\"/><circle cx=\"17\" cy=\"17\" r=\"3\"/><circle cx=\"7\" cy=\"7\" r=\"3\"/>","SlidersHorizontal":"<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>","CloudSun":"<path d=\"M12 2v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"M20 12h2\"/><path d=\"m19.07 4.93-1.41 1.41\"/><path d=\"M15.947 12.65a4 4 0 0 0-5.925-4.128\"/><path d=\"M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z\"/>","Cloud":"<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"/>","Cloudy":"<path d=\"M17.5 12a1 1 0 1 1 0 9H9.006a7 7 0 1 1 6.702-9z\"/><path d=\"M21.832 9A3 3 0 0 0 19 7h-2.207a5.5 5.5 0 0 0-10.72.61\"/>","Zap":"<path d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\"/>","Route":"<circle cx=\"6\" cy=\"19\" r=\"3\"/><path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\"/><circle cx=\"18\" cy=\"5\" r=\"3\"/>","Clock3":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4\"/>","CalendarDays":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","PlugZap":"<path d=\"M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z\"/><path d=\"m2 22 3-3\"/><path d=\"M7.5 13.5 10 11\"/><path d=\"M10.5 16.5 13 14\"/><path d=\"m18 3-4 4h6l-4 4\"/>","Landmark":"<path d=\"M10 18v-7\"/><path d=\"M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z\"/><path d=\"M14 18v-7\"/><path d=\"M18 18v-7\"/><path d=\"M3 22h18\"/><path d=\"M6 18v-7\"/>","FileDown":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M12 18v-6\"/><path d=\"m9 15 3 3 3-3\"/>","FileText":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","Download":"<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>","Redo2":"<path d=\"m15 14 5-5-5-5\"/><path d=\"M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13\"/>","RotateCcw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","Menu":"<path d=\"M4 5h16\"/><path d=\"M4 12h16\"/><path d=\"M4 19h16\"/>","X":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","Check":"<path d=\"M20 6 9 17l-5-5\"/>","CircleCheck":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","CircleHelp":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/>","CircleAlert":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","CircleGauge":"<path d=\"M15.6 2.7a10 10 0 1 0 5.7 5.7\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M13.4 10.6 19 5\"/>","Info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","Ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","Save":"<path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/>","History":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>","Bookmark":"<path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/>","BookmarkPlus":"<path d=\"M12 7v6\"/><path d=\"M15 10H9\"/><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/>","FolderOpen":"<path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\"/>","Upload":"<path d=\"M12 3v12\"/><path d=\"m17 8-5-5-5 5\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>","Printer":"<path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/><path d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\"/><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\"/>","ClipboardList":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>","Database":"<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>","BookOpen":"<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>","Gauge":"<path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/>","Trees":"<path d=\"M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z\"/><path d=\"M7 16v6\"/><path d=\"M13 19v3\"/><path d=\"M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5\"/>","CarFront":"<path d=\"m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8\"/><path d=\"M7 14h.01\"/><path d=\"M17 14h.01\"/><rect width=\"18\" height=\"8\" x=\"3\" y=\"10\" rx=\"2\"/><path d=\"M5 18v2\"/><path d=\"M19 18v2\"/>","Car":"<path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\"/><circle cx=\"7\" cy=\"17\" r=\"2\"/><path d=\"M9 17h6\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/>","WalletCards":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2\"/><path d=\"M3 11h3c.8 0 1.6.3 2.1.9l1.1.9c1.6 1.6 4.1 1.6 5.7 0l1.1-.9c.5-.5 1.3-.9 2.1-.9H21\"/>","Banknote":"<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M6 12h.01M18 12h.01\"/>","Coins":"<path d=\"M13.744 17.736a6 6 0 1 1-7.48-7.48\"/><path d=\"M15 6h1v4\"/><path d=\"m6.134 14.768.866-.5 2 3.464\"/><circle cx=\"16\" cy=\"8\" r=\"6\"/>","ChartColumn":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","ChartLine":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"m19 9-5 5-4-4-3 3\"/>","ArrowDownRight":"<path d=\"m7 7 10 10\"/><path d=\"M17 7v10H7\"/>","TrendingUp":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","LayoutGrid":"<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\"/><rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\"/>","ScanLine":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><path d=\"M7 12h10\"/>","Maximize2":"<path d=\"M15 3h6v6\"/><path d=\"m21 3-7 7\"/><path d=\"m3 21 7-7\"/><path d=\"M9 21H3v-6\"/>","MoveRight":"<path d=\"M18 8L22 12L18 16\"/><path d=\"M2 12H22\"/>","ArrowLeft":"<path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/>","ArrowRightLeft":"<path d=\"m16 3 4 4-4 4\"/><path d=\"M20 7H4\"/><path d=\"m8 21-4-4 4-4\"/><path d=\"M4 17h16\"/>","RefreshCw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","MapPinned":"<path d=\"M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0\"/><circle cx=\"12\" cy=\"8\" r=\"2\"/><path d=\"M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712\"/>","Settings":"<path d=\"M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","PanelTop":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/>","SquareDashed":"<path d=\"M5 3a2 2 0 0 0-2 2\"/><path d=\"M19 3a2 2 0 0 1 2 2\"/><path d=\"M21 19a2 2 0 0 1-2 2\"/><path d=\"M5 21a2 2 0 0 1-2-2\"/><path d=\"M9 3h1\"/><path d=\"M9 21h1\"/><path d=\"M14 3h1\"/><path d=\"M14 21h1\"/><path d=\"M3 9v1\"/><path d=\"M21 9v1\"/><path d=\"M3 14v1\"/><path d=\"M21 14v1\"/>","MousePointer2":"<path d=\"M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z\"/>","DatabaseZap":"<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 15 21.84\"/><path d=\"M21 5V8\"/><path d=\"M21 12L18 17H22L19 22\"/><path d=\"M3 12A9 3 0 0 0 14.59 14.87\"/>","ChartSpline":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7\"/>","Wrench":"<path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z\"/>","PanelRightOpen":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M15 3v18\"/><path d=\"m10 15-3-3 3-3\"/>","HardDrive":"<path d=\"M10 16h.01\"/><path d=\"M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"/><path d=\"M21.946 12.013H2.054\"/><path d=\"M6 16h.01\"/>","ArrowDown":"<path d=\"M12 5v14\"/><path d=\"m19 12-7 7-7-7\"/>","Layers3":"<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/>","BatteryFull":"<path d=\"M10 10v4\"/><path d=\"M14 10v4\"/><path d=\"M22 14v-4\"/><path d=\"M6 10v4\"/><rect x=\"2\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\"/>","CircleDollarSign":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 18V6\"/>","Share2":"<circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\"/><line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\"/>","TriangleAlert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","ExternalLink":"<path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/>","Undo2":"<path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11\"/>","Equal":"<line x1=\"5\" x2=\"19\" y1=\"9\" y2=\"9\"/><line x1=\"5\" x2=\"19\" y1=\"15\" y2=\"15\"/>","FileSpreadsheet":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","Trash2":"<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>","Calculator":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>","Sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","Lightbulb":"<path d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/><path d=\"M9 18h6\"/><path d=\"M10 22h4\"/>"};
+'use strict';
+const VERSION='1.0.0', H=Array.from({length:24},(_,h)=>h), sum=a=>a.reduce((s,x)=>s+x,0), clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+const districts=['康巴什区','东胜区','伊金霍洛旗'], siteNames=['中心医院东侧停车场','商圈公共停车场','社区公共停车场'];
+const variants=['保守','基准','乐观'], weather=['弱光','常态','晴好'], configs=['纯购电','光伏 + 充电','光储 · 不补电','光储 · 限量补电','光储 · 成本调度'];
+const cids=['A','B','C0','C1','C2'];
+function initial(i=0){
+  const d=[96,132,72][i];
+  return {site:i,name:siteNames[i],scenario:1,sky:1,mode:2, layout:0,
+    length:[56,64,49][i], width:[36,40,33][i],reserve:6,entrance:6,bay:2.6,depth:5.4,lane:6,
+    fast:[9,12,6][i],slow:[6,8,10][i],fastkw:70,slowkw:11,cabinet:[460,600,350][i],grid:[400,520,300][i],wait:6,dwell:1,share:[70,60,87][i],
+    chargeEff:94,aux:2,
+    roof:[1100,780,940][i],density:0.2,coverage:80,pv:[215,165,180][i],inv:190,az:180,tilt:25,loss:5,
+    batt:240,pcs:100,minSOC:10,maxSOC:90,ce:94,de:94,cap:60,endBuy:6,release:16,wear:0.035,
+    lowW:30,highW:30,lowSun:46,highSun:154,
+    period:15,discount:6,replace:9,repl:42,salvage:5,ramp:80,
+    civil:30,connect:26,rent:[8,13,6][i],fixed:8,maint:1.4,feePower:0,tax:0,revShare:4,acCost:0.55,dcCost:4.2,pvCost:3.2,batCost:1.05,pcsCost:0.022,
+    budget:250,minServe:90, notes:'',
+    ranges:{arrivals:[Math.round(d*.64),d,Math.round(d*1.4)], privateK:[11,15,19],taxiK:[22,27,31],sun:[1250,1500,1680],service:[.25,.42,.55],sale:[.73,.78,.83],off:[.43,.34,.28],normal:[.68,.59,.53],peak:[.95,.87,.79],build:[115,100,91]},
+    prices:[0,0,0,0,1,1,2,2,1,1,1,0,0,0,0,0,1,1,2,2,2,2,1,1],
+    privateCurve:[1,0,0,0,0,1,2,4,10,11,8,5,3,4,7,9,8,6,7,6,5,3,2,1],
+    taxiCurve:[1,1,0,0,1,2,3,3,2,2,3,5,8,9,4,3,4,7,9,6,4,3,2,2],
+    sunCurve:[0,0,0,0,0,0,1,8,23,45,68,84,98,100,92,75,49,25,9,1,0,0,0,0],
+    customSun:false
+  }
+}
+function layoutFor(p){
+  const angled=p.layout===1, a=angled?Math.PI/3:Math.PI/2;
+  const pitch=p.bay/Math.sin(a),deep=p.depth*Math.sin(a)+p.bay*Math.cos(a);
+  const edge=angled?p.depth*Math.cos(a):0;
+  const cols=Math.max(0,Math.floor((p.length-p.entrance-edge)/pitch));
+  const rows=Math.max(0,Math.floor((p.width-p.reserve)/(2*deep+p.lane)))*2;
+  const slots=cols*rows, room=Math.max(0,slots-p.wait);
+  const fast=Math.min(p.fast,room), slow=Math.min(p.slow,room-fast),active=fast+slow;
+  const canopy=Math.min(p.length*p.width,active*deep*pitch)*p.coverage/100;
+  const maxpv=Math.floor((p.roof+canopy)*p.density);
+  return {slots,cols,rows,fast,slow,active,maxpv,canopy,deep,pitch,edge,overflow:Math.max(0,p.fast+p.slow+p.wait-slots)}
+}
+function splitTotal(values,n){
+  let left=0;const t=sum(values);
+  return values.map(v=>{const b=Math.round(left);left+=n*v/t;return Math.round(left)-b})
+}
+function demand(p,x,l){
+  const n=Math.round(x.arrivals*p.share/100),priv=splitTotal(p.privateCurve,n), taxi=splitTotal(p.taxiCurve,x.arrivals-n);
+  // Each request is a one-hour block. Cars may occupy a bay after charging.
+  let held=[],rows=[],queue=[];
+  for(let t=0;t<72;t++){
+    const h=t%24, used=k=>sum(held.filter(r=>r.k===k&&r.until>t).map(r=>r.count));
+    let free=[Math.max(0,l.fast-used(0)),Math.max(0,l.slow-used(1))],groups=[];
+    const process=(type,count,delayed)=>{
+      // Reserve higher-power bays for the larger requests first.
+      for(const k of (type||x.privateK>p.slowkw*p.chargeEff/100?[0,1]:[1,0])){
+        const ct=Math.min(count,free[k]);if(ct<=0)continue;
+        const need=type?x.taxiK:x.privateK, give=Math.min(need,(k?p.slowkw:p.fastkw)*p.chargeEff/100);
+        groups.push({type,ct,need,give,delayed});held.push({k,count:ct,until:t+p.dwell});
+        free[k]-=ct;count-=ct;
+      }
+      return count
+    }
+    held=held.filter(r=>r.until>t);
+    let lost=[0,0],ret=0;for(const item of queue){const rest=process(item.type,item.ct,true);lost[item.type]+=rest;ret+=item.ct-rest}
+    queue=[];
+    let wf=Math.min(p.wait,l.slots);
+    for(const type of [1,0]){
+      const left=process(type,type?taxi[h]:priv[h],false),hold=Math.min(left,wf);
+      lost[type]+=left-hold; wf-=hold;if(hold)queue.push({type,ct:hold});
+    }
+    const requested=sum(groups.map(g=>g.ct*g.give))/(p.chargeEff/100);
+    const load=Math.min(requested,p.cabinet)+p.aux;
+    if(t>=48)rows.push({h,priv:priv[h],taxi:taxi[h],groups,load,requested,lost:sum(lost),wait:sum(queue.map(q=>q.ct)),ret,
+      count:sum(groups.map(g=>g.ct)),occupied:l.active-sum(free),price:[x.off,x.normal,x.peak][p.prices[h]]})
+  }
+  return rows
+}
+function genProfile(p,x,l,w){
+  const shift=p.customSun?0:(p.az-180)/60;
+  const at=i=>p.sunCurve[i]||0;
+  const arr=H.map(h=>{const u=h-shift,k=Math.floor(u);return at(k)*(1-u+k)+at(k+1)*(u-k)});
+  const coef=p.customSun?1:Math.max(.35, Math.cos((p.tilt-30)*Math.PI/180)*(.8+.2*Math.cos((p.az-180)*Math.PI/180)));
+  const ratio=[p.lowSun/100,1,p.highSun/100][w];
+  const target=Math.min(p.pv,l.maxpv)*x.sun/365*coef*(1-p.loss/100)*ratio;
+  return arr.map(v=>Math.min(p.inv,v*target/(sum(arr)||1)))
+}
+function runDay(p,req,pv,mode){
+  const ce=p.ce/100,de=p.de/100,eff=ce*de,capacity=mode>=2?p.batt*(p.maxSOC-p.minSOC)/100:0;
+  const r=req.map((q,h)=>{const solar=mode?pv[h]:0, direct=Math.min(q.load,solar),gap=q.load-direct;
+    return {...q,solar,direct,gap,out:0,pin:0,gin:0,available:Math.max(0,solar-direct),chargeMax:h<p.release?Math.min(p.pcs,Math.max(0,solar-direct)):0,disMax:h>=p.release?Math.min(p.pcs,gap):0}
+  });
+  const total=k=>sum(r.map(o=>o[k]));
+  const pvBudget=Math.min(total('chargeMax'),capacity/ce,total('disMax')/eff);
+  const gridRoom=Math.max(0,Math.min(capacity/ce,total('disMax')/eff)-pvBudget);
+  const buySlots=r.filter(o=>o.h<p.endBuy&&o.h<p.release&&o.available<1e-7)
+    .sort((a,b)=>a.price-b.price||a.h-b.h);
+  const sales=r.filter(o=>o.disMax>0).sort((a,b)=>b.price-a.price||a.h-b.h);
+  const required=o=>Math.min(o.disMax,Math.max(0,o.gap-p.grid));
+  const compulsory=sum(sales.map(required));
+  // Dispatch by marginal value after reserving discharge for grid shortages.
+  function allocate(inGrid){
+    let gridLeft=inGrid,pvLeft=pvBudget;
+    for(const o of buySlots){o.gin=Math.min(gridLeft,p.pcs,Math.max(0,p.grid-o.gap));gridLeft-=o.gin}
+    for(const o of r){o.pin=Math.min(pvLeft,o.chargeMax);pvLeft-=o.pin;o.out=0}
+    let left=(pvBudget-pvLeft+inGrid-gridLeft)*eff;
+    for(const o of sales){o.out=Math.min(required(o),left);left-=o.out}
+    for(const o of sales){const y=Math.min(o.disMax-o.out,left);o.out+=y;left-=y}
+    let cost=0,lack=0,peak=0;
+    for(const o of r){
+      const g=Math.min(p.grid,Math.max(0,o.gap-o.out))+o.gin;
+      cost+=o.price*g+o.out*p.wear;peak=Math.max(peak,g);lack+=Math.max(0,o.gap-o.out-p.grid)
+    }
+    return {cost:cost+peak*p.feePower*12/365,lack,bought:inGrid-gridLeft}
+  }
+  let best=allocate(0);
+  if(mode>=3 && gridRoom>0){
+    const lim=Math.min(gridRoom,mode===3?p.cap:Infinity,sum(buySlots.map(o=>Math.min(p.pcs,Math.max(0,p.grid-o.gap)))));
+    const levels=new Set([lim,clamp(compulsory/eff-pvBudget,0,lim)]);
+    let pos=0;for(const o of buySlots){pos+=Math.min(p.pcs,Math.max(0,p.grid-o.gap));levels.add(Math.min(pos,lim))}
+    pos=compulsory;for(const o of sales){pos+=o.disMax-required(o); levels.add(clamp(pos/eff-pvBudget,0,lim))}
+    for(let k=1;k<20;k++)levels.add(lim*k/20);
+    for(const size of levels){const alt=allocate(size);if(alt.lack<best.lack-1e-7||Math.abs(alt.lack-best.lack)<1e-7&&alt.cost<best.cost-1e-7)best=alt}
+    allocate(best.bought)
+  }
+  let ep=0,eg=0,maxGrid=0;
+  for(const o of r){
+    ep+=o.pin*ce; eg+=o.gin*ce;
+    o.pout=o.out*(ep+eg>1e-8?ep/(ep+eg):0);o.gout=o.out-o.pout;
+    ep=Math.max(0,ep-o.pout/de);eg=Math.max(0,eg-o.gout/de);
+    o.soc=capacity?100*(ep+eg)/p.batt+p.minSOC:0;
+    o.gridDirect=Math.min(p.grid,Math.max(0,o.gap-o.out));o.grid=o.gridDirect+o.gin;maxGrid=Math.max(o.grid,maxGrid);
+    o.curtail=Math.max(0,o.available-o.pin);o.short=Math.max(0,o.gap-o.out-o.gridDirect);
+    o.bill=o.grid*o.price;o.served=o.load-o.short;
+    const scale=o.requested?clamp((o.served-p.aux)/o.requested,0,1):0;
+    o.energy=sum(o.groups.map(g=>g.give*g.ct*scale));
+    for(const type of [0,1])o[type?'doneT':'doneP']=sum(o.groups.map(g=>+(g.type===type&&g.give*scale>=g.need-1e-7)*g.ct));
+    o.done=o.doneT+o.doneP;o.green=o.direct+o.pout;
+  }
+  const all={rows:r,maxGrid};
+  for(const k of ['load','solar','direct','pin','gin','out','pout','gout','grid','curtail','short','bill','energy','green','served','done','doneP','doneT','wait','taxi','priv','lost','count'])all[k]=total(k)
+  all.pct=all.served?all.green/all.served*100:0;all.used=all.solar?(1-all.curtail/all.solar)*100:0;
+  return all
+}
+function finance(p,x,l,days,m){
+  const w=[p.lowW,100-p.lowW-p.highW,p.highW].map(v=>v/100);
+  const avg=k=>sum(days.map((day,i)=>day[k]*w[i]));
+  const capex=[p.civil,p.connect,p.dcCost*l.fast+p.acCost*l.slow,m?Math.min(l.maxpv,p.pv)*p.pvCost/10:0,m>=2&&p.batt>0?p.batt*p.batCost/10+p.pcs*p.pcsCost:0].map(a=>a*x.build/100);
+  const invest=sum(capex),revenue=avg('energy')*(x.sale+x.service)*365/1e4, bill=avg('bill')*365/1e4,
+  demandFee=Math.max(...days.filter((_,i)=>w[i]>0).map(d=>d.maxGrid))*12*p.feePower/1e4,
+  variable=revenue*p.revShare/100, recurring=p.rent+p.fixed+invest*p.maint/100+demandFee, wear=avg('out')*365*p.wear/1e4;
+  // wear is a dispatch shadow cost. Financial statements use actual replacements instead.
+  let cash=[-invest],flows=[],cum=-invest,npv=-invest,earn=0,discCost=invest,discVol=0,payback=null;
+  for(let y=1;y<=p.period;y++){
+    const up=y===1?p.ramp/100:1,rev=revenue*up, annual=(bill+variable)*up+recurring,
+      residual=y===p.period?invest*p.salvage/100:0, swap=p.replace===y?capex[4]*p.repl/100:0,
+      ebit=rev-annual-invest*(1-p.salvage/100)/p.period,tax=Math.max(0,ebit)*p.tax/100,
+      cf=rev-annual-tax-swap+residual,df=(1+p.discount/100)**y;
+    earn+=ebit;npv+=cf/df;discCost+=(annual+swap+tax-residual)/df;discVol+=avg('energy')*365*up/df;
+    if(cum<0&&cum+cf>=0)payback=(residual||swap)?y:y-1-cum/cf;
+    cum+=cf;if(cum<0)payback=null;
+    flows.push({y,rev,annual,tax,swap,residual,cf,cum,npv});cash.push(cf)
+  }
+  return {days,capex,invest,flows,cash,revenue,bill,variable,demandFee,recurring,wear,profit:revenue-bill-variable-recurring,
+    npv,roi:invest?earn/p.period/invest*100:null,payback:invest?payback:null,unit:discVol?discCost*1e4/discVol:null,
+    complete:avg('done')/x.arrivals*100,green:avg('served')?avg('green')/avg('served')*100:0,avg}
+}
+function solve(p,s=p.scenario){
+  const x=Object.fromEntries(Object.entries(p.ranges).map(([k,v])=>[k,v[s]])),l=layoutFor(p),q=demand(p,x,l);
+  const profiles=weather.map((_,i)=>genProfile(p,x,l,i));
+  const all=configs.map((_,m)=>finance(p,x,l,profiles.map(pv=>runDay(p,q,pv,m)),m));
+  const f=all[p.mode], day=f.days[p.sky];
+  return {x,l,q,all,f,day}
+}
+function comparable(a,b){
+  return a.days.every((da,i)=>da.rows.every((o,h)=>Math.abs(o.energy-b.days[i].rows[h].energy)<1e-5&&Math.abs(o.short-b.days[i].rows[h].short)<1e-5))
+}
+if(typeof module!=='undefined')module.exports={solve,initial,runDay,layoutFor,comparable};
+
+// Original schematic vector artwork. Distances and road geometry are illustrative.
+function districtScene(p){
+ let seed=233+p.site; const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ const choose=a=>a[Math.floor(rand()*a.length)];
+ const pt=(x,y,z=0)=>[450+x*.945-y*.327,286+x*.237+y*.678-z];
+ const xy=(...a)=>pt(...a).map(x=>x.toFixed(1)).join(',');
+ const plane=(x,y,w,h,z=0)=>[[x,y,z],[x+w,y,z],[x+w,y+h,z],[x,y+h,z]];
+ const poly=(pts,c,attrs='')=>`<polygon points="${pts.map(a=>xy(...a)).join(' ')}" fill="${c}" ${attrs}/>`;
+ const rect=(x,y,w,h,c,z=0,attr='')=>poly(plane(x,y,w,h,z),c,attr);
+ const roadLine=(x,y,a,b,color,width=1,dash='')=>`<line x1="${pt(x,y)[0]}" y1="${pt(x,y)[1]}" x2="${pt(a,b)[0]}" y2="${pt(a,b)[1]}" stroke="${color}" stroke-width="${width}" stroke-dasharray="${dash}"/>`;
+ const cube=(x,y,w,d,h,top,front,right,base=0)=>{
+   let [a,b,c,e]=plane(x,y,w,d,base),up=plane(x,y,w,d,base+h);
+   return poly([b,c,up[2],up[1]],right)+poly([c,e,up[3],up[2]],front)+poly(up,top)
+ }
+ let svg=`<svg class="city" viewBox="0 0 900 552" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-label="城区场地示意，非测绘地图">
+ <defs><linearGradient id="lawn" x2="1" y2="1"><stop stop-color="#cbdcc7"/><stop offset="1" stop-color="#adcbb4"/></linearGradient>
+ <radialGradient id="foliage" cx="30%" cy="23%" r="75%"><stop stop-color="#c3d996"/><stop offset=".5" stop-color="#9cc388"/><stop offset=".97" stop-color="#6ba47e"/></radialGradient>
+ <radialGradient id="pine" cx="30%" cy="22%" r="78%"><stop stop-color="#aad0a1"/><stop offset=".6" stop-color="#7ab28d"/><stop offset="1" stop-color="#4c8974"/></radialGradient>
+ <linearGradient id="pave" x2=".3" y2="1"><stop stop-color="#aed7ce"/><stop offset="1" stop-color="#77c6b0"/></linearGradient>
+ <filter id="pinSh" x="-60%" y="-60%" width="240%" height="250%"><feDropShadow dx="1" dy="4" stdDeviation="4" flood-color="#153e39" flood-opacity=".28"/></filter>
+ <pattern id="roofCell" width="9.45" height="7.1" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .25 -.48 1 0 0)"><rect width="10" height="8" fill="#356687"/><path d="M0 7V0H10" stroke="#9fc7d9" stroke-width=".85" fill="none"/></pattern></defs>
+ <rect width="900" height="552" fill="#e1e6e0"/>`;
+ const arr=[],add=(x,y,s)=>arr.push({z:y+.25*x,s});
+ function tree(x,y,r=10){
+   const [u,v]=pt(x,y),rr=r*(.74+rand()*.55);
+   add(x,y,`<g transform="translate(${u.toFixed(1)} ${v.toFixed(1)}) scale(${(rr/10).toFixed(2)})"><ellipse cx="6" cy="3" rx="12" ry="6.6" fill="#285841" opacity=".14"/><path d="M0 0V-7" stroke="#856c52" stroke-width="2.2"/><ellipse cy="-10" rx="9" ry="10.5" fill="url(#${rand()>.46?'foliage':'pine'})"/><path d="M-6 -12q.6 -4 5 -5" fill="none" stroke="white" stroke-width="1.6" opacity=".23" stroke-linecap="round"/></g>`)
+ }
+ function building(x,y,w,d,h,hospital=false){
+   let roof=choose(['#f8f7ee','#f5f4e9','#f6f9f8','#f6f4eb']),s=rect(x+10,y+h*.14,w+h*.32,d+h*.28,'#516e692b');
+   s+=cube(x,y,w,d,h,roof,'#dee4df','#bdcfcf');
+   for(let z=5;z<h-5;z+=11){
+     s+=poly([[x+3,y+d,z],[x+w-3,y+d,z],[x+w-3,y+d,z+6],[x+3,y+d,z+6]],hospital?'#80abb6':'#acbfc1');
+     s+=poly([[x+w,y+3,z],[x+w,y+d-3,z],[x+w,y+d-3,z+6],[x+w,y+3,z+6]],hospital?'#6496a4':'#92abae')
+   }
+   for(let k=8;k<w;k+=13)s+=poly([[x+k,y+d,0],[x+k+2.8,y+d,0],[x+k+2.8,y+d,h-2],[x+k,y+d,h-2]],'#e8eee9');
+   for(let k=7;k<d-2;k+=12)s+=poly([[x+w,y+k,0],[x+w,y+k+2,0],[x+w,y+k+2,h-2],[x+w,y+k,h-2]],'#c4d5d3');
+   s+=rect(x+3,y+3,w-6,d-6,'#dfe6e2',h)+rect(x+5,y+5,w-10,d-10,roof,h);
+   s+=cube(x+8,y+7,w*.34,d*.31,5,'#fffef5','#d0d9d4','#b0c5c2',h);
+   if(w>58)s+=cube(x+w*.58,y+7,15,11,4,'#ecefe8','#cdd8d2','#b4c5c1',h)
+   if(hospital){
+     s+=cube(x+w*.5-17,y+d,34,3,h+1,'#fff','#f9f8f1','#e5e4df');
+     const [u,v]=pt(x+w*.5,y+d+3,h-17);
+     s+=`<path d="M-4 -12H4V-4H12V4H4V12H-4V4H-12V-4H-4Z" fill="#eb806d" transform="translate(${u} ${v}) skewY(14)"/>`
+   }
+   add(x+w/2,y+d,s)
+ }
+ function car(x,y,hor=false,paint=null){
+    const w=hor?16:8,d=hor?8:16,c=paint||choose(['#ffffff','#fffdf3','#43768a','#f1b765','#72858f','#dfe9e9']);
+    add(x+w/2,y+d,rect(x+2,y+2,w,d,'#41595744')+cube(x,y,w,d,3,c,'#b6c7c8','#819298')+cube(x+w*.14,y+d*.16,w*.72,d*.68,3,'#466270','#577181','#688393',3)+rect(x+w*.23,y+d*.27,w*.54,d*.45,c,6))
+ }
+ const xs=[-586,-224,233,610],ys=[-460,-157,155,437];
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++){
+   let x=xs[i]+39,y=ys[j]+36,w=xs[i+1]-x-39,d=ys[j+1]-y-36;
+   svg+=rect(x-10,y-10,w+20,d+20,'#f2f2e9')+rect(x,y,w,d,'url(#lawn)');
+   if(i!==1||j!==1){
+     const hosp=i===0&&j===1;
+     svg+=rect(x+14,y+13,w-28,d-26,'#e3e6dd');
+     if(hosp){
+        building(x+24,y+35,70,130,48);
+        building(x+104,y+25,142,74,82,p.site===0);
+        building(x+114,y+108,133,43,27);
+        for(let v=0;v<8;v++)car(x+95+v*18,y+182)
+     }else if(i===2&&j===1){
+        building(x+27,y+29,114,56,47);building(x+160,y+30,94,108,89);
+        building(x+40,y+116,86,44,44);
+        for(let k=0;k<12;k++)tree(x+30+k*17,y+185,12)
+     }else{
+       for(let a=0;a<3;a++)for(let b=0;b<2;b++){
+          const bx=x+24+(w-42)/3*a,by=y+19+(d-24)/2*b;
+          if(rand()<.14){for(let v=0;v<11;v++)tree(bx+rand()*60,by+rand()*45,13)}
+          else building(bx,by+rand()*12,(w-57)/3-6,44+rand()*15,24+rand()*64)
+       }
+     }
+   }
+   for(let k=3;k<w-4;k+=18){tree(x+k,y+4,9);if(k<w*.4||k>w*.6)tree(x+k,y+d-5,9)}
+   for(let k=22;k<d-8;k+=19){tree(x+3,y+k,9);tree(x+w-5,y+k,8)}
+ }
+ for(const x of xs){
+    svg+=rect(x-28,-900,56,1800,'#c3cecc');
+    for(let a of [-1.4,1.4,-14,14])svg+=roadLine(x+a,-900,x+a,900,Math.abs(a)<3?'#fbefcf':'#fcfcf8',1.2,Math.abs(a)<3?'':'8 6');
+ }
+ for(const y of ys){
+    svg+=rect(-900,y-25,1800,50,'#c4cfcd');
+    for(let a of [-1.3,1.3,-13,13])svg+=roadLine(-900,y+a,900,y+a,Math.abs(a)<3?'#ffefc8':'#fff',1.15,Math.abs(a)<3?'':'9 6');
+    for(const x of xs){
+       svg+=rect(x-32,y-26,64,52,'#c4cfcd');
+       for(let k=-21;k<=22;k+=6) for(let s of [-1,1])svg+=rect(x+k,y+s*35-5,3.6,10,'#ffffffdb')+rect(x+s*40-5,y+k,10,3.6,'#ffffffdb')
+    }
+    for(let n=-500;n<610;n+=67+rand()*74)if(!xs.some(x=>Math.abs(n-x)<70))car(n,y+(rand()<.5?-17:10),true)
+ }
+ for(const x of xs)for(let n=-470;n<440;n+=62+rand()*45)if(!ys.some(y=>Math.abs(n-y)<55))car(x+(rand()<.5?-21:13),n)
+ const mid=`stroke-linejoin="round" stroke-width="4.5" stroke="#00836d"`;
+ svg+=rect(-168,-104,346,203,'#ffffff',0,'stroke="white" stroke-width="9"')+rect(-168,-104,346,203,'url(#pave)',0,mid);
+ svg+=rect(-160,-96,330,187,'none',0,'stroke="white" stroke-width="1.5" stroke-dasharray="6 4"');
+ svg+=rect(-150,-85,310,157,'#8eb4ac')+rect(-150,-39,310,56,'#c3d6cf')+rect(-10,-15,40,135,'#c3d6cf');
+ for(let i=0;i<17;i++){for(let k of [-79,26]){
+    if(k>0&&i>=7&&i<=10)continue;
+    let x=-144+i*17.5;svg+=rect(x,k,17.5,39,'none',0,'stroke="#edf7ee" stroke-width="1.7"');
+    if(rand()<.84)car(x+4,k+11);
+    add(x+1,k+38,cube(x+1,k+35,3.8,4,8,'#fafffd','#fafbf8','#64998d'))
+ }}
+ for(const [x,y,w] of [[-146,-85,119],[31,-85,119],[-146,26,103],[49,26,101]]){
+   let s=rect(x+6,y+5,w,35,'#0b3b4a30');
+   for(const a of [x+5,x+w-10])s+=cube(a,y+9,4,4,20,'#fff','#e5edee','#819d9b');
+   s+=cube(x,y,w,34,2.6,'url(#roofCell)','#c4dae4','#95b6cd',20)+rect(x,y,w,34,'none',22.6,'stroke="#f4fbfc" stroke-width="1.8"');
+   add(x+w/2,y+60,s)
+ }
+ for(let i=0;i<10;i++){tree(-148+i*31,78,6);tree(-148+i*31,-93,6)}
+ svg+=arr.sort((a,b)=>a.z-b.z).map(o=>o.s).join('');
+ function sign(x,y,txt){
+   const w=txt.length*13+24;
+   return `<g transform="translate(${x} ${y})"><rect x="${-w/2}" y="-15" width="${w}" height="27" rx="8" fill="#fffffff2" stroke="#1437291a"/><text font-size="13" fill="#435e5b" font-weight="600" x="0" y="3" text-anchor="middle">${txt}</text></g>`
+ }
+ svg+=sign(150,182,['市中心医院','商业中心','社区中心'][p.site])+sign(767,295,['办公区','商务区','居民区'][p.site])+sign(585,76,'住宅区');
+ svg+=`<g font-size="14" letter-spacing="4" fill="#657f7d" text-anchor="middle"><text transform="translate(393 378) rotate(14)">${p.site===0?'苏都街':'城市主路'}</text><text transform="translate(205 303) rotate(-64.3)">${p.site===0?'恩和路':'支路'}</text></g>
+ <ellipse cx="455" cy="280" rx="33" ry="17" fill="#08645844"/><ellipse cx="455" cy="278" rx="16" ry="8" fill="#f6fff8c9"/>
+ <g filter="url(#pinSh)" transform="translate(455 241)"><path d="M0 36C-6 30 -26 10 -26 -6A26 26 0 0 1 26 -6C26 10 6 30 0 36Z" fill="#006f5a" stroke="white" stroke-width="3"/><path d="M4 -22L-13 -3H-3L-6 11L12 -10H2Z" fill="#f8d574"/></g>`;
+ return svg+'</svg>'
+}
+
+function sitePlan(p,l){
+ const sc=Math.min(722/p.length,390/p.width),W=p.length*sc,D=p.width*sc;
+ const x=(860-W)/2,y=(494-D)/2,w=l.pitch*sc,d=l.deep*sc,off=p.entrance*sc/2;
+ let s=`<svg viewBox="0 0 860 508" class="diagram"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#9acbc4" stroke-opacity=".35"/></pattern></defs><rect width="860" height="508" fill="#ebf4f0"/><rect width="860" height="508" fill="url(#grid)"/>
+ <g font-size="15" text-anchor="middle" fill="#54776c"><text x="430" y="${y-16}">${p.length} m</text><text transform="translate(${x-19} 250) rotate(-90)">${p.width} m</text></g>
+ <g transform="translate(${x} ${y})"><rect width="${W}" height="${D}" rx="3" fill="#fdfefc" stroke="#529083" stroke-width="2"/>
+ <rect width="${W}" height="${p.reserve*sc}" fill="#badbd0"/><text x="${W/2}" y="${p.reserve*sc*.55+4}" fill="#3e6b60" font-size="${Math.min(p.reserve*sc*.64,14)}" text-anchor="middle">设备及检修预留区 · ${p.reserve} m</text>`;
+ for(let row=0;row<l.rows;row++){
+   const y=p.reserve*sc+row*d+Math.ceil(row/2)*p.lane*sc;
+   if(row%2===0)s+=`<rect y="${y+d}" width="${W}" height="${p.lane*sc}" fill="#e7eeeb"/><path d="M0 ${y+d+p.lane*sc/2}h${W}" stroke="white" stroke-width="3" stroke-dasharray="25 12"/><text x="${W*.5}" y="${y+d+p.lane*sc/2+4}" font-size="13" text-anchor="middle" fill="#658078">→　行车道 ${p.lane} m　→</text>`;
+   for(let c=0;c<l.cols;c++){
+     let i=row*l.cols+c, k=i<l.fast?0:i<l.active?1:i<l.active+p.wait?2:3;
+     const fill=['#057e6b','#5895c4','#e6ae49','#dce5df'][k];
+     s+=`<g transform="translate(${off+c*w+1} ${y+2}) skewX(${p.layout?Math.atan(l.edge/l.deep)*180/Math.PI:0})">
+     <rect width="${Math.max(1,w-2)}" height="${d-4}" fill="${fill}" rx="2"/>
+     <rect x="${w*.17}" y="${d*.13}" width="${w*.6}" height="${d*.58}" rx="${w*.13}" stroke="white" opacity=".6" fill="none"/>
+     <text x="${w*.47}" y="${d*.52}" fill="${k===3?'#68857e':'white'}" text-anchor="middle" font-size="${Math.min(13,w*.32,d*.24)}">${i+1}</text></g>`
+   }
+ }
+ return s+`<path d="M${off/2} ${D+25}v-42l-6 8m6-8 6 8M${W-off/2} ${D-17}v42l-6-8m6 8 6-8" stroke="#067955" stroke-width="3" fill="none"/></g></svg>`
+}
+
+const $=q=>document.querySelector(q), app=$('#app'),overlay=$('#overlay');
+let p=initial(),page=0,hour=18,sceneSite=-1,scene='',zoom=1,pan=[0,0],modal='',group=0,run,runs;
+const num=(v,n=0)=>v==null||!Number.isFinite(v)?'—':v.toLocaleString('zh-CN',{minimumFractionDigits:n,maximumFractionDigits:n});
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const ic=(name,size=17)=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" width="${size}" height="${size}" aria-hidden="true">${icons[name]||icons.Info}</svg>`;
+const btn=(a,t,c='btn',icon='',title='')=>`<button type="button" data-act="${a}" class="${c}" ${title?'title="'+esc(title)+'" aria-label="'+esc(title)+'"':''}>${icon?ic(icon):''}${t}</button>`;
+const note=(t,w=false)=>`<div class="tip ${w?'warn':''}">${ic(w?'TriangleAlert':'Info',15)}<span>${t}</span></div>`;
+const legend=items=>`<div class="legend">${items.map(([c,t])=>`<span class="leg"><i class="dot" style="background:${c}"></i>${t}</span>`).join('')}</div>`;
+const fact=(k,v,u='')=>`<div><small>${k}</small><strong>${v} <small>${u}</small></strong></div>`;
+const seg=(key,items,cl='seg',sel=p[key])=>`<div class="${cl}">${items.map((name,i)=>btn('select:'+key+':'+i,name,i===sel?'on':'')).join('')}</div>`;
+const klass=(v)=>v<0?'warn':v>0?'green':'';
+const money=(v,n=1)=>`<span class="${klass(v)}">${num(v,n)}</span>`;
+const ttime=h=>String(h).padStart(2,'0')+':00';
+const arrJoin=a=>a.join('');
+const block=(title,inner,right='')=>`<div><div class="klabel between"><span>${title}</span>${right}</div>${inner}</div>`;
+const tabnames=['站点选址','车位排布','光储配置','分时调度','投资回报'];
+const subtitles=['选择候选地块，设定客流与接电条件','按场地尺寸试排车位，检查高峰服务能力','匹配车棚、屋面与设备上限，预览典型日发电','比较三种补储策略，追踪每一度电的来源和成本','对比整站现金流与设备增量价值'];
+const navicons=['MapPinned','SquareParking','Sun','ChartNoAxesCombined','Wallet'];
+const logo=`<svg viewBox="0 0 44 44" width="39" height="39" fill="none"><path d="M6 20a16 16 0 0 1 32 0" fill="#ffcc70"/><path d="M4 23c14 5 27-7 37-1M7 30c11 4 22-5 30-2M13 37c7 1 12-3 18-3" stroke="#8bdfbd" stroke-width="4.6" stroke-linecap="round"/><path d="M23 5l-9 11h8l-2 6 10-12h-8z" fill="#134339"/></svg>`;
+function nav(){
+ return `<header><div class="headnav"><div class="brand">${logo}<b>光序</b><span>光储充规划台</span></div><nav class="nav">${tabnames.map((n,i)=>btn('page:'+i,n,'step '+(page===i?'on':''),navicons[i])).join('')}</nav><div class="tools">${btn('sources','<span>数据依据</span>','headbtn','BookOpen','数据依据')+btn('export','导出方案','export','Download')}</div></div></header>`
+}
+function titlebar(){
+ return `<div class="titlebar between"><div><div class="row"><h1 class="break">${page?tabnames[page]:esc(p.name)}</h1><span class="pill">${ic('CircleAlert',13)}模拟测算</span></div><div class="sub">${page?esc(p.name)+'　/　'+subtitles[page]:'鄂尔多斯市　/　'+districts[p.site]+'　/　'+(p.site?'虚构候选地块':'中心医院片区 · 场地待核实')}</div></div><div class="tools">${btn('optim','<span>配置比选</span>','btn','Sparkles','配置比选')+btn('library','<span>方案库</span>','btn','FolderOpen','方案库')+btn('params:'+([0,1,2,3,4][page]),'<span>参数中心</span>','btn','SlidersHorizontal','参数中心')+btn('save','<span>保存方案</span>','btn','BookmarkPlus','保存方案')}</div></div>`
+}
+function slider(k,label,u,min,max,step=1,ends=false){
+ const v=getVal(k);
+ return `<div class="sl"><div class="kv"><label for="sl-${k}">${label}</label><button class="val" data-act="precise:${k}" title="点击精确输入">${v}<small>${u}</small></button></div><input aria-label="${label}" id="sl-${k}" data-slide="${k}" type="range" min="${min}" max="${max}" step="${step}" value="${v}" style="--v:${(v-min)/(max-min)*100}%">${ends?'<div class="ends"><span>'+min+'</span><span>'+max+'</span></div>':''}</div>`
+}
+const weatherSwitch=()=>seg('sky',weather.map((n,i)=>ic(['Cloudy','CloudSun','Sun'][i],15)+n));
+const scenarioSwitch=()=>block('测算情景',seg('scenario',variants,'seg em'),btn('params:0','编辑区间','link'));
+function controls(){
+ let {x,l,day:d,f}=run;
+ const common=`<div class="between"><h2>${['站点条件','排布设置','设备选型','调度设置','财务假设'][page]}</h2>${btn('reset','重置','link dim','RotateCcw')}</div>`;
+ let items;
+ if(page===0)items=block('候选场地',btn('sites',`<span class="grow break">${esc(p.name)}</span>${ic('ChevronDown',16)}`,'selector','MapPin'))+
+   scenarioSwitch()+'<div class="divider"></div><div class="sliderlist">'+
+   slider('arrivals','预计日到站量','车次',10,500)+slider('share','私家车占比','%',0,100)+slider('grid','可用接电容量','kW',0,2000,10)+'</div>'+
+   `<div class="kv small dim"><span>私家车 ${d.priv} 车次 · 营运车 ${d.taxi} 车次</span>${btn('params:5','客流曲线','link')}</div>`;
+ if(page===1)items=block('车位方向',seg('layout',['垂直 90°','斜列 60°']))+
+  '<div class="sliderlist">'+slider('length','场地净长','m',20,150)+slider('width','场地净宽','m',15,100)+slider('fast','直流快充位','个',0,80)+slider('slow','交流慢充位','个',0,80)+slider('wait','候车位','个',0,30)+'</div>'+
+  `<div class="kv"><small>快充 ${p.fastkw} kW · 慢充 ${p.slowkw} kW</small>${btn('params:1','尺寸与功率','link')}</div>`;
+ if(page===2)items=block('典型日天气',weatherSwitch())+'<div class="sliderlist">'+slider('pv','光伏装机','kWp',0,700,5)+slider('roof','额外可用屋面','m²',0,3600,10)+slider('tilt','组件倾角','°',0,65)+slider('batt','储能容量','kWh',0,1200,10)+slider('pcs','充放电功率','kW',0,500,5)+'</div>'+
+ `<div class="kv"><small>气电待核 · 禁止上网</small>${btn('params:2','效率与朝向','link')}</div>`;
+ if(page===3)items=block('典型日天气',weatherSwitch())+block('储能策略',seg('battery',['不补电','限量补电','成本调度'],'seg em',p.mode-2))+
+ '<div class="sliderlist">'+slider('cap','限量策略每日上限','kWh',0,500,5)+slider('off','谷时购电价','元/度',0,2,.01)+slider('peak','峰时购电价','元/度',0,3,.01)+'</div>'+
+ `<div class="kv"><small>平段 ${num(x.normal,2)} 元/度</small>${btn('params:5','编辑分时表','link')}</div>`+note('电网补储仅作假设比较，实际许可待合同核实。');
+ if(page===4)items=scenarioSwitch()+block('对照配置',seg('mode',['纯购电','光充','光储 C0','光储 C1','光储 C2'],'pills'))+
+  '<div class="sliderlist">'+slider('service','充电服务费','元/度',0,2,.01)+slider('rent','年度租金','万元',0,100,.5)+slider('period','运营期限','年',1,30)+slider('discount','年折现率','%',0,20,.5)+'</div>'+
+  `<div class="kv"><small>项目口径 · 不含融资</small>${btn('params:4','编辑成本','link')}</div>`;
+ return `<section class="card panel">${common+items}${page<4?btn('page:'+(page+1),'下一步　'+tabnames[page+1]+' '+ic('ArrowRight',18),'next primary'):btn('export','导出测算结果','next primary','Download')}</section>`
+}
+function mapPane(){
+ if(sceneSite!==p.site){scene=districtScene(p);sceneSite=p.site}
+ return `<section class="mapbox"><div class="scene">${scene}<span class="sitebubble">${esc(p.name)}</span></div>
+ <div class="maptop">${btn('mapMenu',districts[p.site]+ic('ChevronDown',14),'float','Layers')+btn('compareSites','选址比选','float','ArrowRightLeft')}</div>
+ <div class="maplist hidden">${districts.map((n,i)=>btn('site:'+i,n,' '+(i===p.site?'active':''),'MapPin')).join('')}</div>
+ <div class="north" title="方向仅作示意"><svg viewBox="0 0 32 32" width="32"><path fill="#123e36" d="M16 8L9 26L16 22L23 26Z"/><path fill="#80aa9d" d="M16 8V22L23 26Z"/><text fill="#123e36" x="16" y="8" text-anchor="middle" font-size="8" font-weight="700">N</text></svg></div>
+ <div class="zoom">${btn('plus','','square','Plus','放大')+btn('minus','','square','Minus','缩小')+btn('locate','','square','LocateFixed','复位')}</div>
+ <div class="mapfoot"><div class="float">${ic('Layers',14)}场地示意 · 非实测地图</div></div></section>`
+}
+const labels=[['日交付电量','完成车次','光伏供电占比','预计总投资'],['理论车位','可用充电位','日完成车次','最大排队'],['可装光伏上限','光伏日发电量','日光伏入储','日弃光量'],['购电费','储能放电','光伏供电占比','节省电费'],['总投资','净现值 NPV','年均回报率 ROI','静态回收期']];
+function indicators(r){
+ const {day:d,l,f,all}=r;const pp=f.payback;
+ return [
+ [[d.energy,'kWh','Zap'],[d.done,'车次','CarFront'],[d.served?d.pct:null,'%','Sun',1],[f.invest,'万元','Wallet',1]],
+ [[l.slots,'个','SquareParking'],[l.active,'个','PlugZap'],[d.done,'车次','CarFront'],[Math.max(...d.rows.map(o=>o.wait)),'辆','Clock3']],
+ [[l.maxpv,'kWp','Sun'],[d.solar,'kWh','Zap'],[d.pin,'kWh','BatteryCharging'],[d.curtail,'kWh','CloudSun']],
+ [[d.bill,'元/日','Wallet',1],[d.out,'kWh','BatteryCharging'],[d.served?d.pct:null,'%','Sun',1],[comparable(all[0],f)?all[0].days[p.sky].bill-d.bill:null,'元/日','Coins',1]],
+ [[f.invest,'万元','Wallet',1],[f.npv,'万元','TrendingUp',1],[f.roi,'%','ChartNoAxesCombined',1],[pp,'年','Clock3',1]]
+ ][page]
+}
+function strip(){
+ const items=indicators(run);
+ return `<section class="card strip">${items.map(([v,u,icon,n],i)=>{
+   const vals=runs.map(r=>indicators(r)[i][0]),valid=vals.filter(t=>t!=null);
+   const span=valid.length?num(Math.min(...valid),n)+' – '+num(Math.max(...valid),n)+(valid.length<3?' *':''):'—';
+   const isPay=page===4&&i===3;
+   return `<div class="metric"><div class="label">${ic(icon,18)}${labels[page][i]}</div><div class="num ${v<0?'warn':''}">${v==null?(isPay?run.f.invest?'未回本':'不适用':u==='%'?'不适用':'不可比'):num(v,n)}<small>${v==null?'':u}</small></div><small>${isPay&&valid.length<3?'部分情景未回本':(valid.length===3&&Math.max(...valid)-Math.min(...valid)<1e-6?'三组情景相同':'情景范围　'+span)}</small></div>`
+ }).join('')}</section>`
+}
+function table(headers,rows,cl=''){
+ return `<div class="tablewrap"><table class="${cl}"><thead><tr>${headers.map(a=>'<th>'+a+'</th>').join('')}</tr></thead><tbody>${rows.map(r=>`<tr class="${r.sel?'sel ':''}${r.action?'selectable':''}" ${r.action?'data-act="'+r.action+'"':''}>${(r.cells||r).map(t=>'<td>'+t+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`
+}
+function plot(rows,series,{stack=false,line=null,suffix='',cursor=false}={}){
+ const W=770,h=225,w=696,left=52,top=20,dx=w/rows.length;
+ const value=(r,k)=>r[k];
+ const vals=rows.flatMap(r=>stack?[sum(series.map(([k])=>r[k])),r[line?.[0]]||0]:series.map(([k])=>r[k]));
+ const bottom=Math.min(0,...vals),max=Math.max(1,...vals),factor=10**Math.floor(Math.log10((max-bottom)/4));
+ const gap=Math.ceil((max-bottom)/4/factor)*factor,lo=Math.floor(bottom/gap)*gap,hi=Math.ceil(max/gap)*gap;
+ const y=v=>top+h-(v-lo)/(hi-lo)*h,xx=i=>left+dx*(i+.5);
+ let s=`<svg viewBox="0 0 ${W} 292" aria-label="数值图表"><defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#13a589" stop-opacity=".24"/><stop offset="1" stop-color="#13a589" stop-opacity=".015"/></linearGradient></defs>`;
+ for(let v=lo;v<hi+gap*.3;v+=gap)s+=`<line x1="${left}" y1="${y(v)}" x2="${left+w}" y2="${y(v)}" stroke="${v===0?'#99b6ab':'#e2ece5'}" stroke-dasharray="${v===0?'':'4 4'}"/><text x="${left-9}" y="${y(v)+4}" text-anchor="end">${num(v,gap<1?1:0)}</text>`;
+ rows.forEach((r,i)=>{
+   let pos=0;
+   for(const [k,c,t,type] of series)if(type!=='line'){
+     const end=pos+value(r,k);
+     s+=`<rect x="${xx(i)-dx*.34}" width="${dx*.68}" y="${Math.min(y(pos),y(end))}" height="${Math.max(.01,Math.abs(y(pos)-y(end)))}" rx="2" fill="${r[k]<0?'#d78b69':c}"><title>${t} ${num(r[k],2)}</title></rect>`;
+     if(stack)pos=end
+   }
+   if(i%(rows.length>18?3:rows.length>12?2:1)===0||i===rows.length-1)
+   s+=`<text x="${xx(i)}" y="271" text-anchor="middle">${r.tick??String(i).padStart(2,'0')+suffix}</text>`;
+ });
+ for(const [k,c,t,type] of line?[line]:series)if(line||type==='line'){
+   const path=rows.map((r,i)=>(i?'L':'M')+xx(i)+' '+y(r[k])).join(' ');
+   if(page===2&&k==='solar')s+=`<path d="${path}L${xx(rows.length-1)} ${y(0)}H${xx(0)}Z" fill="url(#fade)"/>`;
+   s+=`<path d="${path}" fill="none" stroke="${c}" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>`;
+   rows.forEach((r,i)=>s+=`<circle cx="${xx(i)}" cy="${y(r[k])}" r="3" fill="white" stroke="${c}" stroke-width="1.8"><title>${t} ${num(r[k],2)}</title></circle>`)
+ }
+ if(cursor)rows.forEach((r,i)=>s+=`<rect class="hr" data-act="hour:${i}" x="${xx(i)-dx/2}" y="${top}" width="${dx}" height="${h}" fill="${i===hour?'#17857015':'transparent'}" stroke="${i===hour?'#207e6288':'none'}" rx="4"><title>${ttime(i)} 点击查看明细</title></rect>`);
+ return '<div class="chart">'+s+'</svg></div>'
+}
+function viz(){
+ const {l,day:d,f,x}=run;
+ if(page===0)return mapPane();
+ if(page===1)return `<section class="card plan"><div class="between"><h2>车位平面试排</h2><span class="pill good">${num(p.length*p.width)} m² · 矩形假设</span></div><div class="planmap">${sitePlan(p,l)}</div>${legend([['#057e6b','快充 '+l.fast],['#5895c4','慢充 '+l.slow],['#e6ae49','候车 '+Math.min(l.slots,p.wait)],['#dce5df','预留 '+Math.max(0,l.slots-l.active-p.wait)]])}</section>`;
+ const o=d.rows[hour], isF=page===4, storage=page===3;
+ let series=page===2?[['solar','#078366','可用光伏','line'],['load','#cc8727','站内需求','line']]:storage?[['direct','#169574','光伏直供'],['out','#eba93f','电池放电'],['gridDirect','#6598c1','电网直供'],['short','#d4755b','缺电']]:[['cf','#40aa8e','年度净现金流'],['cum','#174f46','累计现金流','line']];
+ const data=isF?[{cf:-f.invest,cum:-f.invest},...f.flows]:d.rows;
+ return `<section class="card viz"><div class="between"><div><h2>${['','','光伏出力与充电需求','逐时供电构成','项目现金流'][page]}</h2><div class="sub">${isF?'万元 · 第 0 年为建设投入':weather[p.sky]+'典型日 · 每小时电量（kWh）'}</div></div>${isF?btn('annual','年度明细','btn','FileSpreadsheet'):btn('detail','逐时明细','btn','Clock3')}</div>
+ ${legend(series.map(([k,c,t])=>[c,t]))}
+ ${plot(data,series,{stack:storage,cursor:!isF})}
+ ${isF?`<div class="facts">${fact('稳定年收入',num(f.revenue,1),'万元')+fact('年运营支出',num(f.bill+f.recurring+f.variable,1),'万元')+fact('交付成本',num(f.unit,2),'元/度')}</div>`:
+ `<div class="between highlight"><div>${btn('hour:'+((hour+23)%24),'','square','ChevronLeft','上一小时')}<strong>${ttime(hour)}</strong>${btn('hour:'+((hour+1)%24),'','square','ChevronRight','下一小时')}</div><div class="row wrap small">${(storage?[['电价',num(o.price,2)+' 元'],['电网入储',num(o.gin,1)+' 度'],['放电',num(o.out,1)+' 度'],['SOC',num(o.soc,1)+'%']]:[['光伏',num(o.solar,1)],['直供',num(o.direct,1)],['入储',num(o.pin,1)],['弃光',num(o.curtail,1)]]).map(([k,v])=>'<span>'+k+' <b>'+v+'</b></span>').join('')}</div></div>`}
+ </section>`
+}
+
+const pct=x=>x==null?'—':num(x,1)+'%';
+function sceneTable(){
+ return table(['情景','日到站','日交付 / 度','完成率','光伏占比','总投资 / 万元','NPV / 万元','回收期'],runs.map((a,i)=>({sel:i===p.scenario,action:'select:scenario:'+i,cells:[variants[i],a.x.arrivals,num(a.day.energy),pct(a.f.complete),pct(a.f.green),num(a.f.invest,1),money(a.f.npv),a.f.payback?num(a.f.payback,1)+' 年':'未回本']})))
+}
+function configTable(){
+ const {all}=run;
+ return table(['供电方案','总投资 / 万元','年购电 / 万元','完成率','NPV / 万元','回收期','增量对照','差额 NPV / 万元'],all.map((a,i)=>{
+  const j=i>=2?1:0;
+  return {sel:i===p.mode,action:'select:mode:'+i,cells:[cids[i]+'　'+configs[i],num(a.invest,1),num(a.bill,2),pct(a.complete),money(a.npv),a.payback?num(a.payback,1)+' 年':a.invest?'未回本':'不适用',i?cids[i]+' − '+cids[j]:'基线',i?comparable(a,all[j])?money(a.npv-all[j].npv):'服务不同':'—']}
+ }))
+}
+function dispatchTable(){
+ const {all}=run;
+ return table(['策略','电网入储 / 度','光伏入储 / 度','放出 / 度','弃光 / 度','光伏占比','未供 / 度','日电费 / 元'],all.slice(2).map((a,j)=>{
+ const d=a.days[p.sky];return {sel:j+2===p.mode,action:'select:mode:'+(j+2),cells:[['C0 不补电','C1 限量补电','C2 成本调度'][j],num(d.gin,1),num(d.pin,1),num(d.out,1),num(d.curtail,1),pct(d.pct),num(d.short,1),num(d.bill,2)]}
+ }))
+}
+const lower=(title,content,right='')=>`<section class="card lower"><div class="between"><h2>${title}</h2>${right}</div><div class="block">${content}</div></section>`;
+function below(){
+ const {l,day:d,all,f,x}=run;
+ const notices=[];
+ if(l.overflow)notices.push('场地还差 '+l.overflow+' 个位置。已按候车、快充、慢充顺序压减至可排数量，不代表原方案可落地。');
+ if(l.maxpv<p.pv&&p.mode)notices.push('装机目标超过面积上限，按 '+l.maxpv+' kWp 测算。');
+ if(f.complete<p.minServe)notices.push('完成率低于 '+p.minServe+'% 服务目标。请核对功率、到站高峰、车位和占位时间。');
+ if(f.invest>p.budget)notices.push('超过模拟预算 '+num(f.invest-p.budget,1)+' 万元。');
+ if(f.days.some(o=>o.short>.001))notices.push('有时段供电受限，实际交付量计费，服务不同的增量结果暂停。');
+ let out=notices.length?'<div class="statusline">'+note(notices.join('　'),true)+'</div>':'';
+ const sceneBox=()=>lower('上下行情景对照',sceneTable()+`<div class="summaryline">范围取三组输入的最小和最大结果，非置信区间。日指标取${weather[p.sky]}日，年指标按天气权重汇总。点击任一行可切换。</div>`,btn('params:0','调整区间','link','SlidersHorizontal'));
+ if(page===0){
+   out+=sceneBox()+lower('地块核查清单',`<div class="facts">${['场地授权与可用边界','现有充电设施及经营权','并网容量与购电合同'].map(s=>`<div><div class="row">${ic('CircleAlert',15)}${s}</div><p class="amber small">待核实</p></div>`).join('')}</div><p class="summaryline">${p.site?'此点位仅作城区对照情景。':'公开规划曾列出鄂尔多斯银行（中心医院东）停车场，现状、可经营范围及设备均待核实。若已有站点，需补录存量成本后再作增量比较。'}</p>`,btn('sources','查看资料','link','BookOpen'));
+ }
+ if(page===1){
+   const line=[['priv','#16826d','私家车'],['taxi','#db9f39','网约 / 出租车']];
+   out+=lower('分时到站与完成情况',legend([['#16826d','私家车'],['#db9f39','营运车'],['#28537c','完成车次']])+plot(d.rows,line,{stack:true,line:['done','#28537c','完成']})+`<div class="facts">${fact('私家车完成',d.doneP+' / '+d.priv)+fact('营运车完成',d.doneT+' / '+d.taxi)+fact('放弃 / 未充足',d.lost+' / '+(d.count-d.done),'车次')}</div><p class="summaryline">默认充电 1 小时，满位最多排至下一小时，功率不足可能部分交付。场地按双排车位和共用车道试排，未做转弯轨迹、结构或施工校核。</p>`,btn('params:5','分时到站权重','link','Settings2'))
+ }
+ if(page===2)out+=lower('设备与电量核对',`<div class="facts">${fact('车棚可铺面积',num(l.canopy),'m²')+fact('光伏装机 / 交流上限',num(Math.min(p.pv,l.maxpv))+' / '+p.inv,'kW')+fact('电池可用容量',num(p.batt*(p.maxSOC-p.minSOC)/100,1),'kWh')+fact('光伏直接利用',num(d.direct,1),'kWh')+fact('光伏就地消纳',d.solar?pct(d.used):'—')+fact('电池往返效率',pct(p.ce*p.de/100))}</div><p class="summaryline">可装上限取车棚可铺面积和额外屋面之和 × 装机密度。倾角与方位按简化系数调整模拟曲线，未经当地实测校准。</p>`,btn('params:2','全部设备参数','link','SlidersHorizontal'));
+ if(page===3){
+   const delta=all[2].days[p.sky].bill-d.bill;
+   out+=lower('同一电池 · 三种调度',dispatchTable()+opsExplain()+`<div class="summaryline">${weather[p.sky]}日相对 C0 少付 ${num(delta,2)} 元电费。调度另外考虑模拟循环成本和需量费。电网入储后单独记账，不算作光伏。上方节省电费以纯购电为基准。</div>`,btn('detail','核对 24 小时','link','Clock3'));
+   out+=lower('电池电量变化',plot(d.rows,[['soc','#0f8b71','期末 SOC %','line']])+note('每小时末电量占额定容量的百分比。日初回到日末同一储量，未计上网。'));
+ }
+ if(page===4){
+   out+=lower('同站配置与增量比较',configTable()+breakEven()+`<div class="summaryline">点击行切换配置。三种光储充都与光充比较。服务量不一致时不计算节省。收益不重复叠加光伏自用和峰谷套利。</div>`,"<div class='row'>"+btn('traffic','保本车次','link','Calculator')+btn('annual','逐年差额','link','FileSpreadsheet')+'</div>' )+
+   lower('建设投资拆分 · 万元',table(['项目','场地土建','接入配电','充电设备','光伏','储能与变流器','合计'],[[configs[p.mode],...f.capex.map(n=>num(n,2)),num(f.invest,2)]]),btn('params:4','更改报价','link','Settings2'))+sceneBox()+sensitivity();
+ }
+ return out
+}
+function render(refresh=true){
+ if(refresh){runs=variants.map((_,i)=>solve(p,i));run=runs[p.scenario]}
+ app.innerHTML=nav()+`<main>${titlebar()}<div class="main-grid">${viz()+controls()}</div>${strip()+below()}<footer>光序 · 鄂尔多斯　/　${variants[p.scenario]}情景 · ${weather[p.sky]}日 · ${configs[p.mode]}　/　所有输入均为模拟或手动假设，仅供方案讨论　${btn('help','测算口径','link','CircleHelp')}</footer></main>`;
+ setView()
+}
+
+
+const rangeDefs={
+ arrivals:['日到站量','车次',10,500,1],privateK:['私家车目标电量','kWh',1,150,1],taxiK:['营运车目标电量','kWh',1,150,1],
+ sun:['光伏参考利用小时','h/年',0,3000,1],service:['充电服务费','元/度',0,2,.01],sale:['向车主收取的电费','元/度',0,3,.01],
+ off:['谷时购电价','元/度',0,2,.01],normal:['平时购电价','元/度',0,3,.01],peak:['峰时购电价','元/度',0,3,.01],build:['设备与工程报价系数','%',20,300,1]};
+const groups=[
+ {},
+ {length:['场地净长','m',20,150,1],width:['场地净宽','m',15,100,1],reserve:['设备与检修预留带宽','m',1,15,.1],entrance:['出入口合计预留宽度','m',3,18,.1],bay:['车位宽度','m',2,5,.1],depth:['车位长度','m',4,8,.1],lane:['车道宽度','m',3,12,.1],
+ fast:['目标快充位','个',0,80,1],slow:['目标慢充位','个',0,80,1],wait:['候车位','个',0,30,1],
+ fastkw:['快充单枪功率','kW',1,650,1],slowkw:['慢充单枪功率','kW',1,60,1],cabinet:['共享充电总功率','kW',0,5000,1],grid:['可用接电功率','kW',0,2000,1],
+ dwell:['每车占位时间（含充电）','h',1,6,1],share:['私家车占比','%',0,100,1],chargeEff:['充电设备效率','%',50,100,1],aux:['站内辅助负荷','kW',0,200,1],minServe:['目标完成率','%',0,100,1]},
+ {pv:['目标光伏装机','kWp',0,700,1],inv:['逆变器交流上限','kW',0,1000,1],roof:['额外可用屋面','m²',0,3600,1],coverage:['充电位车棚覆盖比例','%',0,100,1],density:['光伏装机密度','kWp/m²',.01,.5,.01],tilt:['组件倾角','°',0,65,1],az:['朝向（正南 180°）','°',90,270,1],loss:['发电额外损失','%',0,100,1],
+ batt:['电池额定容量','kWh',0,1200,1],pcs:['充放电功率','kW',0,500,1],minSOC:['SOC 下限与日初','%',0,95,1],maxSOC:['SOC 上限','%',5,100,1],ce:['电池充电效率','%',50,100,1],de:['电池放电效率','%',50,100,1]},
+ {cap:['C1 电网入储上限','度/日',0,500,1],endBuy:['谷电补储窗口结束','时',1,12,1],release:['允许开始放电','时',12,23,1],wear:['循环成本（调度参考）','元/放电度',0,2,.001],lowW:['弱光日占比','%',0,100,1],highW:['晴好日占比','%',0,100,1],lowSun:['弱光发电倍率','%',0,100,1],highSun:['晴好发电倍率','%',100,250,1]},
+ {period:['运营年限','年',1,30,1],discount:['年折现率','%',0,20,.1],budget:['建设预算','万元',0,5000,1],civil:['场地土建及预备费','万元',0,2000,.1],connect:['配电与接入','万元',0,2000,.1],acCost:['单个慢充位投入','万元',0,100,.01],dcCost:['单个快充位投入','万元',0,100,.01],pvCost:['光伏造价','元/W',0,20,.01],batCost:['电池造价','元/Wh',0,10,.01],pcsCost:['储能变流器','万元/kW',0,1,.001],rent:['年度租金','万元',0,100,.1],fixed:['人工保险等年固定费','万元',0,300,.1],maint:['年运维占总投资','%',0,20,.1],feePower:['需量费（按模拟峰值）','元/kW·月',0,200,.1],revShare:['收入分成与平台费','%',0,100,.1],tax:['正利润简化税率','%',0,50,.1],ramp:['首年运营天数比例','%',0,100,1],replace:['更换电芯年份（0 不换）','年',0,30,1],repl:['更换费占储能投入','%',0,150,1],salvage:['期末净残值率','%',0,100,1]},{}
+];
+const tabs=['上下区间','车位与客流','光伏与电池','调度与天气','投资与运营','24 小时表'];
+const defs=Object.assign({},rangeDefs,...groups);
+const getVal=(k,v=p)=>k in rangeDefs?v.ranges[k][v.scenario]:v[k];
+const updateValue=(k,v,obj=p)=>{if(k in rangeDefs)obj.ranges[k][obj.scenario]=v;else obj[k]=v};
+const field=(d,val,attr)=>`<input type="number" min="${d[2]}" max="${d[3]}" step="${d[4]}" value="${val}" aria-label="${d[0]}" title="${d[0]} · ${d[2]} 至 ${d[3]}" required ${attr}>`;
+const setting=(k,v)=>`<label>${defs[k][0]}<span class="unitbox">${field(defs[k],v,'data-key="'+k+'"')}<small>${defs[k][1]}</small></span></label>`;
+let draft,preciseKey;
+function parameterBody(){
+ const f=draft;
+ const tips=['逐列编辑，三组假设独立运行。场地和设备由三组共用。区间是情景结果的最低与最高值，非市场预测。','几何试排按双排共用车道。到站时间按权重分配，满位最多等待 1 小时，其余未服务单列。','方位角东 90°、南 180°、西 270°。模型仅用简化系数。自定义光伏曲线后不再额外调整角度。','凌晨至窗口结束前按低价优先补储。光伏余电优先，预留晚间缺电，余量按高价时段先放。常态天数占剩余比例。','金额以万元为主。充电收入按车端电费与服务费之和。三情景的报价系数统一作用于建设成本。','到站和光伏为相对权重，系统会按全天总量归一化。购电价取各情景的峰平谷输入。价格时段按模拟设置，可逐小时修改。'];
+ let body='';
+ if(group===0)body=table(['项目 / 单位',...variants],Object.entries(rangeDefs).map(([k,d])=>[d[0]+'<br><small>'+d[1]+'</small>',...f.ranges[k].map((v,i)=>`<div class="tiny">${field(d,v,'data-range="'+k+'" data-col="'+i+'"')}</div>`)]),'dense');
+ else if(group===5){
+  body=`<div class="between"><label><input id="custom" type="checkbox" ${f.customSun?'checked':''}> 光伏权重已含角度修正</label>${btn('curvesReset','还原曲线','link','RotateCcw')}</div><br>`+table(['小时','私家车','营运车','光伏','价段'],H.map(h=>[ttime(h),...['privateCurve','taxiCurve','sunCurve'].map((k,i)=>`<div class="tiny">${field([['私家车','营运车','光伏'][i]+ttime(h),'',0,999,1],f[k][h],'data-curve="'+k+'" data-hour="'+h+'"')}</div>`),`<select data-price="${h}" aria-label="${h}时价段">${['谷','平','峰'].map((t,i)=>`<option value="${i}" ${i===f.prices[h]?'selected':''}>${t}</option>`).join('')}</select>`]),'dense')
+ }else body=`<div class="fields">${Object.keys(groups[group]).map(k=>setting(k,f[k])).join('')}</div>`;
+ if(group===0)body+=`<div class="block"><label class="field">自定义站点名称<span class="unitbox"><input maxlength="32" id="name" value="${esc(f.name)}"></span></label><textarea id="notes" maxlength="500" placeholder="自由输入 · 记录材料来源、日期、现场问题或假设理由">${esc(f.notes)}</textarea></div>`
+ if(group===3)body+=`<div class="block">${note('气电含义待甲方确认，目前不计入供给。上网收入为 0。C1 / C2 为模拟购电入储，不表示具备许可。')}</div>`
+ return `<div class="tabs">${tabs.map((t,i)=>btn('tab:'+i,t,i===group?'sel':'')).join('')}</div><div class="block">${note(tips[group])}</div><div class="block">${body}</div>`
+}
+function readDraft(){
+ const b=overlay.querySelector('.body');
+ for(const el of b.querySelectorAll('input[type=number]')){
+  if(!el.checkValidity()){el.reportValidity();return false}
+  const {key,range,col,curve,hour}=el.dataset;
+  if(key)updateValue(key,+el.value,draft);
+  if(range)draft.ranges[range][+col]=+el.value;
+  if(curve)draft[curve][+hour]=+el.value;
+ }
+ if($('#custom')){draft.customSun=$('#custom').checked;b.querySelectorAll('select').forEach(el=>draft.prices[+el.dataset.price]=+el.value)}
+ if($('#name')){draft.name=$('#name').value.trim()||siteNames[draft.site];draft.notes=$('#notes').value}
+ const msg=validate(draft);if(msg){toast(msg);return false}
+ return true
+}
+function validate(a){
+ if(!a||!Number.isInteger(a.site)||a.site<0||a.site>=3)return '站点编号无效';
+ for(const [k,d] of Object.entries(defs)){
+    const arr=k in rangeDefs?a.ranges?.[k]:[a[k]];
+    if(!Array.isArray(arr)||arr.length!==(k in rangeDefs?3:1)||arr.some(n=>!Number.isFinite(n)||n<d[2]||n>d[3]||Math.abs(n/d[4]-Math.round(n/d[4]))>1e-6))return d[0]+'应为 '+d[2]+' 至 '+d[3]+'，步长 '+d[4]
+ }
+ if(a.minSOC>=a.maxSOC)return 'SOC 下限必须小于上限';
+ if(a.lowW+a.highW>100)return '弱光和晴好天数占比合计不能超过 100%';
+ if(a.endBuy>a.release)return '补储窗口不能晚于放电开始时间';
+ for(const k of ['privateCurve','taxiCurve','sunCurve','prices']){
+    const arr=a[k];if(!Array.isArray(arr)||arr.length!==24||arr.some(t=>!Number.isInteger(t)||t<0||t>(k==='prices'?2:999))||k!=='prices'&&!sum(arr))return '检查 24 小时数据，曲线不能全为零'
+ }
+ for(const [k,max] of Object.entries({layout:1,sky:2,mode:4,scenario:2}))if(!Number.isInteger(a[k])||a[k]<0||a[k]>max)return '选项无效';
+ if(typeof a.name!=='string'||!a.name.trim()||a.name.length>32||typeof a.notes!=='string'||a.notes.length>500||typeof a.customSun!=='boolean')return '站点名称或备注无效';
+ return ''
+}
+const refs=[
+ ['康巴什区电动汽车充电设施专项规划（2023—2030）','https://www.kbs.gov.cn/zwgk/zcwj/202312/P020231219662180892771.pdf','表 5-10 第 62 项曾列出鄂尔多斯银行（中心医院东）停车场，3 个交流桩、12 个直流终端为历史规划。演示设备组合独立设定。医院出租车设施另列，不合并。'],
+ ['鄂尔多斯市卫健委 · 市中心医院','https://wjw.ordos.gov.cn/zfxxgkx/fdzdgk_xxgk/zsdw_jgjj/202412/t20241219_1285774.html','苏都街 6 号为医院地址，仅用于定位片区。银行停车场边界、开口、车位及占用未核实。'],
+ ['康巴什区充电基础设施建设运营管理办法','https://www.kbs.gov.cn/protect/P0202512/P020251217/P020251217357830842935.pdf','第十六条涉及政府投资公共停车场特许经营。须核对产权、运营权限和项目适用性。'],
+ ['鄂尔多斯市统计局 · 新型储能产业调研','https://tjj.ordos.gov.cn/dhtjsj/tjfx_78353/202608/t20260803_1833091.html','报告提及区域光伏年均利用 1600–1700 小时。不能直接代表这块屋面，本工具以可调模拟小时数和权重计算。'],
+ ['蒙西工商业代理购电公告 · 2026 年 1 月','https://www.xlgl.gov.cn/xlgl/slsy/xwdt/tzgg/2026011409325470498/index.html','按月公告，仅作机制参考。购电主体、峰谷价格、入储许可、需量及税费均待核。'],
+ ['蒙西代理购电表 · 2024 年 12 月','https://www.tpsq.gov.cn/tpsq/ztzl/yhyshj/2024121209555848581/2024121209552626348.pdf','初始时段参考该历史表的大风季划分。金额均为模拟值，需用当期合同及结算单更新。']
+];
+const sourceBody=()=>`<div class="prose">${note('公开资料查阅于 2026-12-16。地图为原创概念示意，位置和尺寸非实测。所有试算值均为模拟或用户假设。',true)}
+<h3>本站还缺什么</h3><p>可用红线与授权、现有设备清单、逐时到站与交付量、接电批复、合同与收费、设备报价、运维分成和税务口径。气电待确认，暂不计入。若已有站，请先补齐存量投入差额。</p>
+${refs.map(([t,u,d])=>`<a href="${u}" target="_blank" rel="noreferrer">${t}${ic('ExternalLink',14)}</a><p>${d}</p>`).join('')}
+<h3>自填备注</h3><p class="break">${esc(p.notes||'暂无，可在参数中心补充')}</p></div>`;
+const helpBody=()=>`<div class="prose">${note('三个情景仅限条件比较。所有估算均不能替代工程校核、场地授权或投资审批。',true)}
+<h3>车位与服务</h3><p>矩形场地扣除检修、出入口及车道后排双排车位。先保留候车区，再排快充与慢充。到站按相对权重分配整数车次。营运车优先快充，私家车按补电量选择空枪。每车充电窗口 1 小时，其余占位时间不交付，最多等到下一小时。按相同典型日循环以承接跨日占位。完成率只计足额交付车次，部分电量仍按实计费。</p>
+<h3>光伏与气象</h3><p>发电量以装机 × 参考年小时 ÷ 365 为基准，叠加天气比例、角度近似与损失，按光伏权重逐时分配，再受逆变器限幅。倾角以 30°、正南为模拟参考，方位会偏移出力时点。可用自定义权重替代角度修正。年值按弱光、常态和晴好日占比汇总，季节、积雪与逐年衰减未单独建模。</p>
+<h3>能量与策略</h3><p>按交流母线记账。光伏直供优先，放电开始前的余电在电池可用空间、功率和晚间需求允许时入储。其余弃光。C0 不购电入储，C1 限量，C2 在可行档位中选成本较低者。C1/C2 都先给光伏留空间，再按预设低价窗口内从便宜到贵安排购电，优先补接入缺口，再替代高价购电。候选按电费、需量估算和循环成本排序，不保证全局最优。</p>
+<p>电池日初日末都在 SOC 下限。按存量比例分摊放电来源。光伏供电占比 =（直供 + 光伏来源放电）÷ 实际站内负荷，不含电池充电，未计入认证绿电。消纳率含进入电池的光伏。时段内不可同时充放，固定规则不向电网反送。</p>
+<h3>财务与敏感性</h3><p>项目现金流不含贷款。收入按车端交付量 ×（电费 + 服务费）。首年运营比例只缩放收入、购电量电费和抽成。需量按参与年化的最大典型日峰值 × 月费率 × 12 保守估算。按整期直线折旧至残值。ROI 为年均息税前利润 ÷ 总投资。税按正营业利润简算，更换直接计现金支出，不再重复扣循环成本。</p><p>第 0 年记总投入，年末计收付，最后一年加净残值。NPV 按年折现现金流求和。回收期按累计净流入插值，受更换或残值影响时取年末。三个情景的上下沿只表示三次重算的范围。若税、租赁或融资口径不完整，不据此立项。</p></div>`;
+
+
+function hourly(r=run){
+ const headers=['时段','到站','排队','完成','交付','站内需求','光伏可用','直供','光伏入储','电网入储','放电','其中光伏','SOC %','电网购入','弃光','缺电','电价','电费'];
+ return [headers,...r.day.rows.map(o=>[ttime(o.h),o.priv+o.taxi,o.wait,o.done,...[o.energy,o.load,o.solar,o.direct,o.pin,o.gin,o.out,o.pout,o.soc,o.grid,o.curtail,o.short,o.price,o.bill].map(n=>+n.toFixed(3))])]
+}
+function annual(r=run,par=p){
+ const {all,f}=r;
+ const delta=(i,j,y)=>comparable(all[i],all[j])?+(all[i].cash[y]-all[j].cash[y]).toFixed(4):'服务不同';
+ return [['年份','收入','经营支出','简化税费','替换','残值','现金流','累计','累计折现','B−A','C0−B','C1−B','C2−B'],...[{y:0,rev:0,annual:0,tax:0,swap:0,residual:0,cf:-f.invest,cum:-f.invest,npv:-f.invest},...f.flows].map(o=>[o.y,...[o.rev,o.annual,o.tax,o.swap,o.residual,o.cf,o.cum,o.npv].map(n=>+n.toFixed(4)),delta(1,0,o.y),delta(2,1,o.y),delta(3,1,o.y),delta(4,1,o.y)])]
+}
+const snapshot=()=>({version:VERSION,recorded:new Date().toISOString(),simulated:true,input:structuredClone(p)});
+const storeKey='guangxu.snapshots.1';
+function library(){try{return JSON.parse(localStorage.getItem(storeKey)||'[]')}catch{return []}}
+function siteCards(){
+ return `<p class="dim">保留当前地块的手动修改，另两块为城市类型模拟初值。点击卡片查看该地块。城区、成本及客群不同，不能直接认定最优站点。</p><div class="compareCards">${siteNames.map((name,i)=>{
+   const s=i===p.site?p:(sitesCache[i]||initial(i)),a=solve(s);
+   return `<button data-act="site:${i}" class="${i===p.site?'sel':''}"><small>${districts[i]} · ${variants[s.scenario]}</small><h3>${esc(s.name)}</h3><span class="pill">${i?'虚构点位':'规划线索 · 待核'}</span>${[['可排充电位',a.l.active+' 个'],['预计日到站',a.x.arrivals+' 次'],['充电完成率',pct(a.f.complete)],['接电上限',s.grid+' kW'],['光伏供电',pct(a.f.green)],['项目净现值',num(a.f.npv,1)+' 万'],['服务与预算',a.f.complete>=s.minServe&&a.f.invest<=s.budget&&!a.l.overflow?'模拟通过':'需调整']].map(([k,v])=>'<div class="kv"><span>'+k+'</span><b>'+v+'</b></div>').join('')}</button>`
+ }).join('')}</div>${note('地块还需核实产权、通行与实际竞品、露天或屋面条件、租期与接入批复。各地块只在本次打开期间保留修改，长期留存请保存方案。')}`
+}
+let modalTitle='';
+function drawer(type,arg){
+ modal=type;let title='',body='',buttons='',wide=false;
+ switch(type){
+ case 'params':if(!draft)draft=structuredClone(p);group=+arg;title='参数中心';body=parameterBody();buttons=btn('apply','应用并重算','primary','Check');break;
+ case 'precise':preciseKey=arg;draft=structuredClone(p);title='精确输入';body=setting(arg,getVal(arg))+'<p class="block">允许范围 '+defs[arg][2]+' – '+defs[arg][3]+' '+defs[arg][1]+'</p>';buttons=btn('apply','确认调整','primary','Check');break;
+ case 'traffic':title='保本车次试算';body=trafficResult();break;
+ case 'optim':title='配置比选 · 模拟条件';wide=true;body=optimizeBody();break;
+ case 'sites':case 'compareSites':title='候选场地比选';body=siteCards();wide=true;break;
+ case 'detail':case 'annual':{
+  const h=type==='detail',data=h?hourly():annual();
+  title=h?'逐时电量平衡':'逐年项目现金流';wide=true;
+  body=`<p>${variants[p.scenario]}情景 / ${configs[p.mode]}　${h?weather[p.sky]+'日，电量为 kWh，电价元/度，电费元':'金额单位为万元，差额从各方案未舍入现金流得出'}</p><div class="block">${table(data[0],data.slice(1),'dense')}</div><p class="block">可左右滚动查看更多列。${h?'放电中的光伏部分已扣除充放损耗。':'第 0 年为建设投资，项目口径不含融资。'}</p>`;
+  buttons=btn('csv:'+(h?'hour':'year'),'下载 CSV','primary','Download');break}
+ case 'sources':title='数据依据与待核事项';body=sourceBody();buttons=btn('help','测算口径','primary','Calculator');break;
+ case 'help':title='测算口径与边界';body=helpBody();break;
+ case 'reset':title='重置当前场地？';body=note('恢复此场地的初始模拟输入。不会改动方案库和其他地块。',true);buttons=btn('confirmReset','恢复初值','primary','RotateCcw');break;
+ case 'save':title='保存当前方案';body=`<label class="field">名称<span class="unitbox"><input id="saveName" maxlength="48" value="${esc(p.name)} · ${variants[p.scenario]} · ${cids[p.mode]}"></span></label><p class="block">在当前浏览器本地保存完整输入和版本，不上传数据。跨电脑或跨浏览器使用请导出 JSON 快照。</p>`;buttons=btn('confirmSave','保存副本','primary','BookmarkPlus');break;
+ case 'library':{
+  title='方案库';body=`<p>点击已存方案恢复输入。读取前请先保存需要保留的修改。</p>`;
+  const a=library();
+  if(!a.length)body+='<div class="block">'+note('还没有保存的方案，可以保存当前测算，或从本地导入快照。')+'</div>';
+  body+=a.map((o,i)=>`<div class="between"><button class="listbtn" data-act="restore:${i}">${ic('FileText')}<div class="grow break">${esc(o.title)}<em>${esc(new Date(o.recorded).toLocaleString('zh-CN'))} · v${esc(o.version)}</em></div>${ic('ChevronRight')}</button>${btn('delete:'+i,'','square','Trash2','删除此快照')}</div>`).join('');
+  buttons=btn('import','导入快照','btn','Upload')+btn('save','保存方案','primary','BookmarkPlus');break}
+ case 'export':
+ title='导出方案';body=`<h3 class="break">${esc(p.name)}</h3><p>${variants[p.scenario]}情景 · ${configs[p.mode]} · ${weather[p.sky]} · 模拟数据</p>`+[
+   ['report','完整测算报告','离线 HTML，含区间、图表、时序、财务和输入，可打印为 PDF','FileText'],
+   ['csv:hour','24 小时供电表','逐时车流、充放、电量来源与电费 · CSV','Clock3'],
+   ['csv:year','年度现金流','逐年收支、替换、残值和增量对照 · CSV','FileSpreadsheet'],
+   ['json','可复算参数快照','所有场地输入、三组假设与当前策略 · JSON','Database'],
+   ['import','导入已有快照','同版本输入复算，会替换当前未保存的输入','Upload']
+ ].map(([a,t,d,i])=>btn(a,`<div class="grow"><b>${t}</b><em>${d}</em></div>${ic('ChevronRight')}`,'listbtn',i)).join('');break;
+ }
+ modalTitle=title;
+ overlay.innerHTML=`<div class="shade"><aside class="drawer ${wide?'wide':''}" role="dialog" aria-modal="true" aria-label="${title}"><div class="between"><h2>${title}</h2>${btn('close','','square','X','关闭')}</div><div class="body">${body}</div><div class="row">${btn('close',draft?'取消':'关闭')}<div class="grow"></div>${buttons}</div></aside></div>`;
+ document.body.style.overflow='hidden';
+ if(type==='precise')overlay.querySelector('input').select();
+}
+function download(data,mime,suffix){
+ const a=document.createElement('a');const url=URL.createObjectURL(new Blob([data],{type:mime}));a.href=url;
+ a.download='光序-'+p.name.replace(/[^\u3400-\u9fffA-Za-z0-9 _-]/g,'')+'-'+variants[p.scenario]+'-'+cids[p.mode]+'-'+suffix;
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),20000)
+}
+function report(){
+ const year=annual(),hr=hourly(),{day:d,f,l}=run;
+ const style=document.querySelector('style').textContent;
+ const params=table(['参数','所选输入','单位'],Object.entries(defs).map(([k,a])=>[a[0],getVal(k),a[1]]));
+ const report=`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>光序 · 模拟测算报告</title><style>${style}.tablewrap{max-height:none}main{padding:30px}h2{margin:22px 0 12px}.card{margin:16px 0}.selectable{cursor:auto!important}.planfig{max-width:720px;margin:auto}td,th{font-size:12px;padding:8px} @page{size:A4 landscape;margin:12mm}@media print{body{background:white}main{padding:0}.tablewrap{overflow:visible}td,th{font-size:9px;padding:4px 3px}tr,.tip,h2{break-inside:avoid}h2{break-after:avoid}.planfig{max-width:570px}.primary,.lower button{display:none}.seg{display:none}.chart{max-width:680px}a{color:#183f38}}</style><body><main>
+ <div class="between"><h1>光序 · ${esc(p.name)}　模拟测算报告</h1><button class="primary" onclick="window.print()">打印 / PDF</button></div>
+ <p>${districts[p.site]} · ${variants[p.scenario]}情景 · ${weather[p.sky]}日 · ${configs[p.mode]} · ${new Date().toLocaleString('zh-CN')} · v${VERSION}</p>
+ ${note('全篇为模拟或手工假设，地块未核实。气电关闭，不计上网。不得作为工程、合同或投资结论。',true)}
+ <h2>服务与财务摘要</h2><p>可用充电位 ${l.active} 个，典型日交付 ${num(d.energy,1)} kWh，年加权完成率 ${pct(f.complete)}，年光伏供电占比 ${pct(f.green)}。总投资 ${num(f.invest,2)} 万元，项目 NPV ${num(f.npv,2)} 万元，ROI ${pct(f.roi)}，静态回收 ${f.payback?num(f.payback,2)+' 年':'期限内未回本或无投入'}。</p>
+ <p>排布缺位 ${l.overflow} 个，实际使用装机 ${p.mode?Math.min(l.maxpv,p.pv):0} kWp，日未满足电量 ${num(d.short,2)} kWh。预算 ${p.budget} 万元，完成率目标 ${p.minServe}%。</p>
+ <h2>情景区间</h2>${sceneTable()}<h2>概念排布 · 非施工图</h2><div class="planfig">${sitePlan(p,l)}</div><p>按编号依次为快充 ${l.fast}、慢充 ${l.slow}、候车 ${Math.min(l.slots,p.wait)}，其余预留。</p>
+ <h2>同站投资对照</h2>${configTable()}<h2>调度对照</h2>${dispatchTable()}
+ <h2>逐时供电 · kWh，元</h2>${plot(d.rows,[['direct','#159776','直供'],['out','#e8aa43','放电'],['gridDirect','#5892c8','电网直供'],['short','#df7b69','缺电']],{stack:true})}<p>绿为光伏，黄为电池，蓝为电网，红为缺口。横轴为小时。</p>${table(hr[0],hr.slice(1))}
+ <h2>年度现金流与增量 · 万元</h2>${plot([{cf:-f.invest,cum:-f.invest},...f.flows],[['cf','#40aa8e','年度现金流'],['cum','#174f46','累计','line']])}<p>柱形为现金流，折线为未折现累计值。横轴为年度。</p>${table(year[0],year.slice(1))}<h2>参数与输入</h2>${params}
+ <h2>三组输入</h2>${table(['因素',...variants],Object.entries(rangeDefs).map(([k,d])=>[d[0]+' / '+d[1],...p.ranges[k]]))}
+ <h2>原始权重与时段</h2>${table(['时刻','私家车','营运车','光伏','购电段'],H.map(h=>[ttime(h),p.privateCurve[h],p.taxiCurve[h],p.sunCurve[h],['谷','平','峰'][p.prices[h]]]))}
+ <p>曲线已含朝向修正　 ${p.customSun?'是':'否'}，布置为 ${p.layout?'60°':'90°'}。</p><h2>来源与界限</h2>${sourceBody()}${helpBody()}</main></body></html>`;
+ download(report,'text/html;charset=utf-8','模拟报告.html')
+}
+
+
+// Candidate comparison only uses the user's inputs and a finite set of equipment sizes.
+function candidates(base,gridAllowed){
+ const result=[],l=layoutFor(base),keySet=new Set();
+ for(const diff of [0,-2,2]){
+  const fast=base.fast+diff,slow=base.slow-diff;
+  if(fast<0||slow<0)continue;
+  const change={...base,fast,slow};
+  const roofLimit=layoutFor(change).maxpv;
+  const sizes=[...new Set([0,...[.65,1,1.25].map(k=>Math.min(roofLimit,700,Math.round(base.pv*k)))])];
+  const batteries=[...new Set([0,...[.5,1,1.5].map(k=>Math.min(1200,Math.round(base.batt*k)))])];
+  for(const pv of sizes)for(const batt of batteries){
+    if(!pv&&batt)continue;
+    const par={...change,pv,batt};
+    const {all}=solve(par);
+    const modes=pv?(batt?(gridAllowed?[2,3,4]:[2]):[1]):[0];
+    for(const mode of modes){
+      const f=all[mode];
+      if(mode>2&&f.days.every(d=>d.gin<.001))continue;
+      const key=[fast,slow,pv,batt,mode].join('/');
+      if(keySet.has(key))continue;keySet.add(key);
+      const validDays=f.days.filter((d,i)=>[par.lowW,100-par.highW-par.lowW,par.highW][i]>0);
+      const minDone=Math.min(...validDays.flatMap(d=>[d.priv?d.doneP/d.priv*100:100,d.taxi?d.doneT/d.taxi*100:100]));
+      const why=[];
+      if(l.overflow||!l.active)why.push('车位不足');
+      if(minDone+1e-7<base.minServe)why.push('服务未达标');
+      if(f.invest>base.budget)why.push('超过预算');
+      if(!f.avg('energy'))why.push('无交付');
+      if(batt&&base.pcs===0||pv&&base.inv===0)why.push('设备不可用');
+      result.push({fast,slow,pv,batt,mode,minDone,why,npv:f.npv,roi:f.roi,green:f.green,unit:f.unit,invest:f.invest});
+    }
+  }
+ }
+ return result
+}
+let picks=[],goal=0,allowGrid=false;
+function optimizeBody(){
+ const order=[(a,b)=>b.npv-a.npv,(a,b)=>a.invest-b.invest||b.npv-a.npv,(a,b)=>b.green-a.green||b.npv-a.npv,(a,b)=>a.unit-b.unit||b.npv-a.npv][goal];
+ picks.sort(order);
+ const ok=picks.filter(t=>!t.why.length);
+ const best=ok[0],base=run.f;
+ let str=`<p>固定当前场地和${variants[p.scenario]}情景的同一批车辆，测试快慢充位互换、不同光伏装机与电池容量。按预算和两类车辆的最低完成率初筛，仅比较列出的候选。</p>
+ <div class="block">${seg('goal',['净现值高','投入少','光伏占比高','单位成本低'],'seg em',goal)}</div>
+ <div class="block between wrap"><label class="row"><input type="checkbox" style="accent-color:var(--teal)" id="allowGrid" ${allowGrid?'checked':''}>模拟允许电网入储</label><small>预算 ${num(p.budget)} 万 · 完成率 ≥ ${p.minServe}%</small></div>
+ <div class="block">${note('已试算 '+picks.length+' 组，'+ok.length+' 组满足模拟约束。'+(best?('按此目标排序首位的 NPV 为 '+num(best.npv,1)+' 万元，相比当前配置'+(best.npv>=base.npv?'增加':'减少')+num(Math.abs(best.npv-base.npv),1)+' 万元。'+(best.npv<0?'该候选的净现值仍为负。':'')):'没有可选配置。请检查接电与充电功率、场地、预算或服务约束。'),!best||best.npv<0)}</div>`;
+ if(best)str+=`<div class="block">${table(['采用','快 / 慢','光伏 kWp','电池 kWh','最低完成率','投资 万','NPV 万','ROI','光伏占比','元/度'],ok.slice(0,10).map(t=>[btn('pick:'+picks.indexOf(t),cids[t.mode]+' 选用','ghost'),t.fast+' / '+t.slow,t.pv,t.batt,pct(t.minDone),num(t.invest,1),money(t.npv),pct(t.roi),pct(t.green),num(t.unit,2)]),'dense')}</div>`;
+ const rejects=[...new Set(picks.flatMap(a=>a.why))];
+ return str+`<div class="prose"><h3>比较范围与约束</h3><p>快慢充位在当前数量间互换 2 个，总位数不变。光伏取 0、65%、100%、125%，电池取 0、50%、100%、150%，按可装上限裁剪。逆变器和变流器功率固定。A 为纯购电，B 为光充，C0 / C1 / C2 对应不补电、限量补电、成本调度。</p><p>逐个检查参与年化的天气下私家车和营运车完成率，取最低值。不同配置可能完成不同车次，按实际收入比较整站，不视为同等服务的节约。仅在这组候选中排序，投资可行性待核。</p>
+ ${rejects.length?'<h3>未通过的原因（可能重叠）</h3><p>'+rejects.map(r=>r+' '+picks.filter(t=>t.why.includes(r)).length+' 组').join('　')+'</p>':''}
+ <p>选用后将更新当前参数，可在方案库保存多个版本。若选用 A 或 B，光伏或储能会设为零，可以在设备页重新调整。</p></div>`
+}
+function sensitivity(){
+ const items=Object.entries(rangeDefs).map(([k,[name,u]])=>{
+  const changes=[0,1,2].map(s=>{
+    const a=structuredClone(p);
+    a.ranges[k][a.scenario]=a.ranges[k][s];
+    return solve(a).f.npv
+  });
+  return {name,u,values:p.ranges[k],changes,diff:Math.max(...changes)-Math.min(...changes)}
+ }).sort((a,b)=>b.diff-a.diff);
+ const max=Math.max(...items.map(i=>i.diff),1);
+ const rows=items.map(i=>[i.name+' <small>'+i.u+'</small>',i.values.join(' / '),...i.changes.map(v=>money(v)),`<div style="text-align:left;min-width:110px">${num(i.diff,1)}<div style="margin-top:3px;background:#dfede8;border-radius:20px;overflow:hidden"><div style="width:${i.diff/max*100}%;height:5px;background:#109774"></div></div></div>`]);
+ return lower('哪些假设影响回报最大',table(['单独变动的因素','三档输入','保守 NPV','基准 NPV','乐观 NPV','跨度 / 万元'],rows,'dense')+`<p class="summaryline">其余条件固定在当前选择，仅替换单个因素。比较净现值（万元）跨度，请优先核实排在前面的假设。</p>`,btn('params:0','调整区间','link','SlidersHorizontal'))
+}
+function breakEven(){
+ const {f,x}=run,vol=f.avg('energy')*365*(1-p.revShare/100)/1e4;
+ const floor=vol>0?Math.max(0,(f.bill+f.recurring)/vol-x.sale):null;
+ return '<div class="block">'+note(floor==null?'没有可计费交付量或分成已覆盖全部收入。':`维持当前交付量，稳定年经营保本服务费约 ${num(floor,3)} 元/度，当前为 ${num(x.service,2)} 元/度。仅覆盖经营支出，不含回收建设投入。`,floor==null||floor>x.service)+'</div>';
+}
+function opsExplain(){
+ const {day:d,f,all}=run;
+ const ref=all[2].days[p.sky],diff=ref.bill-d.bill;
+ const use=p.mode===2?'未开启电网补储。':d.gin<.01?'受余电空间、充放窗口或补储成本限制，当前策略未补电。':'电网补储 '+num(d.gin,1)+' 度，其中 '+num(d.gout,1)+' 度在高价或缺电时段放出。';
+ return '<div class="block">'+note(use+' 本地光伏直供 '+num(d.direct,1)+' 度，经电池再供 '+num(d.pout,1)+' 度。电池往返损耗 '+num(d.pin+d.gin-d.out,1)+' 度。')+'</div>'
+}
+
+function trafficResult(){
+ const base=structuredClone(p),s=base.scenario;
+ const evaluate=n=>{
+   base.ranges.arrivals[s]=n;
+   const {f,l}=solve(base);
+   const ok=f.days.every((d,i)=>[base.lowW,100-base.lowW-base.highW,base.highW][i]===0||
+    (d.priv===0||100*d.doneP/d.priv>=base.minServe)&&(d.taxi===0||100*d.doneT/d.taxi>=base.minServe));
+   return {n,complete:f.complete,ok:ok&&!l.overflow&&l.active>0,profit:f.profit,npv:f.npv}
+ };
+ const entries=[];let first=null,prev=null,investment=null;
+ for(let n=10;n<=500;n++){
+   const r=evaluate(n);if(r.ok&&r.profit>=0&&!first)first=r;
+   if(r.ok&&r.npv>=0&&!investment)investment=r;
+   entries.push(r);
+ }
+ const rows=entries.filter(r=>r.n===run.x.arrivals||r.n===10||r.n%100===0||Math.abs(r.n-first?.n)<=1||Math.abs(r.n-investment?.n)<=1);
+ return `<p>${esc(p.name)}　·　${configs[p.mode]}　·　${variants[s]}情景</p><div class="block">${note('固定其他假设，每次增加 1 车次，重算每日 10 到 500 车次。各客群在纳入年化的每种天气下均需达到 '+p.minServe+'% 完成率。')}</div>
+ <div class="facts block">${fact('当前到站',run.x.arrivals,'车次/日')+fact('首次经营保本',first?first.n:'未达到',first?'车次/日':'')+fact('首次 NPV 非负',investment?investment.n:'未达到',investment?'车次/日':'')}</div>
+ <div class="block">${table(['日到站','年完成率','服务与排布','经营净流入 / 万','NPV / 万'],rows.map(r=>({sel:r.n===run.x.arrivals,cells:[r.n,pct(r.complete),r.ok?'达标':'未达标',money(r.profit,2),money(r.npv,2)]})),'dense')}</div>
+ <div class="prose"><h3>如何理解临界车次</h3><p>经营保本采用稳定年收入减运营支出，不含建设投资、替换及所得税。NPV 另含初始投资、税费、首年爬坡和折现。仅列首次达标的整数车次，受时段分配、排队和限电影响，之后未必持续达标。区间内未达到时不向外推算。</p></div>`
+}
+
+
+const sitesCache={};
+let timer;
+function toast(t){const n=$('#toast');n.textContent=t;n.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>n.classList.remove('show'),3200)}
+function closeDrawer(){modal='';draft=null;overlay.innerHTML='';document.body.style.overflow=''}
+function setView(){
+ const n=$('.scene');if(!n)return;
+ n.style.transform=`translate(${pan[0]}px,${pan[1]}px) scale(${zoom})`;n.classList.toggle('zoomed',zoom>1)
+}
+function switchPage(i){
+ page=+i;
+ if((page===2||page===3)&&p.mode<2){p.mode=2;toast('切换到 C0 光储配置，以查看设备与调度')}
+ render();window.scrollTo(0,0)
+}
+function restore(obj){
+ if(!obj||obj.version!==VERSION)throw Error('快照版本不匹配');
+ const err=validate(obj.input);if(err)throw Error(err);
+ const base=initial(obj.input.site);
+ for(const k of Object.keys(base))base[k]=structuredClone(obj.input[k]);
+ base.ranges=Object.fromEntries(Object.keys(rangeDefs).map(k=>[k,base.ranges[k]]));
+ p=base;page=0;zoom=1;pan=[0,0];closeDrawer();render();window.scrollTo(0,0);toast('已从输入快照复算')
+}
+function chooseSite(i){
+ sitesCache[p.site]=p;p=sitesCache[i]||initial(i);zoom=1;pan=[0,0];closeDrawer();switchPage(0)
+}
+function act(action){
+ const [a,b,c]=action.split(':');
+ switch(a){
+ case 'optim':allowGrid=false;goal=0;picks=candidates(p,allowGrid);drawer('optim');break;
+ case 'pick':{
+  const {mode,pv,batt,fast,slow}=picks[+b];
+  Object.assign(p,{mode,pv,batt,fast,slow});closeDrawer();switchPage(4);toast('已应用候选配置，更新全部三组情景');break}
+ case 'page':switchPage(+b);break;
+ case 'close':closeDrawer();break;
+ case 'select':
+   if(b==='goal'){goal=+c;drawer('optim');break}
+   if(b==='battery')p.mode=+c+2;else p[b]=+c;render();break;
+ case 'site':chooseSite(+b);break;
+ case 'mapMenu':$('.maplist').classList.toggle('hidden');break;
+ case 'plus':case 'minus':case 'locate':
+   zoom=a==='locate'?1:clamp(zoom+(a==='plus'?.35:-.35),1,2.75);
+   if(zoom===1)pan=[0,0];else pan=pan.map(t=>t*(a==='minus'?.7:1));setView();break;
+ case 'tab':if(readDraft())drawer('params',+b);break;
+ case 'curvesReset':{const init=initial();for(const k of ['privateCurve','taxiCurve','sunCurve','prices','customSun'])draft[k]=init[k];drawer('params',5);break}
+ case 'apply':
+   if(readDraft()){p=draft;closeDrawer();render();toast('参数已更新，三组情景已重新计算')}break;
+ case 'hour':hour=+b;render(false);break;
+ case 'confirmReset':p=initial(p.site);zoom=1;pan=[0,0];closeDrawer();render();toast('已重置当前场地');break;
+ case 'confirmSave':{
+   const title=$('#saveName').value.trim();if(!title)return toast('请填写名称');
+   try{const items=library();items.unshift({...snapshot(),title});localStorage.setItem(storeKey,JSON.stringify(items));closeDrawer();toast('已保存在本机方案库')}
+   catch(e){toast('本地存储不可用，已改为下载快照');act('json')}break}
+ case 'restore':try{restore(library()[+b])}catch(e){toast(e.message)}break;
+ case 'delete':{
+   const ls=library();if(confirm('从方案库删除「'+ls[+b].title+'」？')){ls.splice(+b,1);localStorage.setItem(storeKey,JSON.stringify(ls));drawer('library')}break}
+ case 'csv':{
+   const data=b==='hour'?hourly():annual();
+   const meta=[['光序模拟测算',variants[p.scenario],configs[p.mode],weather[p.sky],b==='hour'?'kWh 元':'万元',VERSION],...data];
+   download('\ufeff'+meta.map(row=>row.join(',')).join('\r\n'),'text/csv;charset=utf-8',b==='hour'?'逐时电量.csv':'年度现金流.csv');break}
+ case 'json':download(JSON.stringify(snapshot(),null,2),'application/json','参数.json');break;
+ case 'report':report();break;
+ case 'import':{
+  const file=document.createElement('input');file.type='file';file.accept='.json';file.onchange=async()=>{
+    try{const src=file.files[0];if(!src)return;if(src.size>1e6)throw Error('文件过大，请选择本站 JSON 快照');restore(JSON.parse(await src.text()))}catch(e){toast('无法导入，'+e.message)}
+  };file.click();break}
+ default:drawer(a,b)
+ }
+}
+document.addEventListener('click',e=>{
+ const cmd=e.target.closest('[data-act]');
+ if(e.target.classList.contains('shade')){closeDrawer();return}
+ if(!cmd?.matches('[data-act="mapMenu"]'))$('.maplist')?.classList.add('hidden');
+ if(cmd)act(cmd.dataset.act)
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeDrawer();$('.maplist')?.classList.add('hidden')}if(e.key==='Enter'&&modal==='precise')act('apply')});
+let frame;
+function refreshPartial(){
+ frame=null;
+ const old=app.querySelector('.panel');runs=variants.map((_,i)=>solve(p,i));run=runs[p.scenario];
+ if(page!==0)app.querySelector('.main-grid section').outerHTML=viz();
+ const container=document.createElement('div');container.innerHTML=controls();
+ const slider=old.querySelector('.sliderlist');
+ container.querySelector('.sliderlist').replaceWith(slider.cloneNode(true));
+ for(const el of ['.kv.small','.tip','.kv:not(.sl .kv):not(.klabel)']){
+  const a=old.querySelector(el),b=container.querySelector(el);if(a&&b&&!a.contains(slider))a.innerHTML=b.innerHTML;
+ }
+ const foot=app.querySelector('footer');
+ for(const el of app.querySelectorAll('.strip,.lower,.statusline'))el.remove();
+ foot.insertAdjacentHTML('beforebegin',strip()+below())
+}
+app.addEventListener('input',e=>{
+ const el=e.target,k=el.dataset.slide;if(!k)return;
+ updateValue(k,+el.value);
+ el.style.setProperty('--v',((el.value-el.min)/(el.max-el.min)*100)+'%');
+ el.parentElement.querySelector('.val').firstChild.textContent=el.value;
+ cancelAnimationFrame(frame);frame=requestAnimationFrame(refreshPartial)
+});
+app.addEventListener('change',e=>{
+ if(e.target.dataset.slide && frame){cancelAnimationFrame(frame);refreshPartial()}
+});
+let drag;
+app.addEventListener('pointerdown',e=>{
+ const n=e.target.closest('.scene');if(!n||zoom<=1)return;
+ n.setPointerCapture(e.pointerId);n.classList.add('drag');drag=[e.clientX-pan[0],e.clientY-pan[1]]
+});
+app.addEventListener('pointermove',e=>{
+ if(!drag)return;const n=$('.scene');if(!n)return;
+ const maxX=n.offsetWidth*(zoom-1)/2,maxY=n.offsetHeight*(zoom-1)/2;
+ pan=[clamp(e.clientX-drag[0],-maxX,maxX),clamp(e.clientY-drag[1],-maxY,maxY)];setView()
+});
+for(const type of ['pointerup','pointercancel'])app.addEventListener(type,()=>{drag=null;$('.scene')?.classList.remove('drag')});
+render();
+
+overlay.addEventListener('change',e=>{
+ if(e.target.id==='allowGrid'){allowGrid=e.target.checked;picks=candidates(p,allowGrid);drawer('optim')}
+})
+
+</script></body></html>
